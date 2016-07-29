@@ -1,6 +1,6 @@
 Every game or studio has a dashboard.
 
-![](https://github.com/amironicheva/testrepo/blob/master/images/kpi_1.png)
+![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/kpi_1.png)
 
 On this page you can see:
 * [[KPIs value|KPIs]]
@@ -16,7 +16,7 @@ You can view information:
 
 You can select the period on the top of page.
 
-![](https://github.com/amironicheva/testrepo/blob/master/images/kpi_5.png)
+![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/kpi_5.png)
 
 
 ***
