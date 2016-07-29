@@ -2,7 +2,7 @@ Information can be selected by means of filters. Filters apply to all informatio
 
 To set the filter click **Filter** on the top of the page.
 
-![](https://github.com/amironicheva/testrepo/blob/master/images/kpi_18.png)
+![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/kpi_18.png)
 
 
 You can set the filter by one or more criteria:
@@ -14,12 +14,12 @@ You can set the filter by one or more criteria:
 * **Age Badge**
 * **Game Version**
 
-![](https://github.com/amironicheva/testrepo/blob/master/images/kpi_19.png)
+![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/kpi_19.png)
 
 
 The number of the applying filters is displayed next to the **Filter** command.
 
-![](https://github.com/amironicheva/testrepo/blob/master/images/kpi_20.png)
+![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/kpi_20.png)
 
 To change or remove filter click **Filter** again, correct the settings or press **RESET FILTER** to remove all filters. Then press **APPLY FILTER**. 
 
