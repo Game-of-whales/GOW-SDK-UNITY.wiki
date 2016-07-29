@@ -10,7 +10,7 @@
 * Head over [here](http://liara.gameofwhales.com/#/), have a short registration, [[register|GAME]] your game and get your game key.
 
 
-* In the Unity editor enable the _In-App Purchasing_ service. 
+* In the Unity editor enable the _In-App Purchasing_ service. If you have this services enabled, just skip to next step. 
 
     >To enable the service go to **Window >> Services**, click _In-App Purchasing_, answer the question about age requirements, press **Enable** on the next step, after that press **Import**. After that you can see _UnityPurchasing_ folder in _Project_ window. 
 
