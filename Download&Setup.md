@@ -1,6 +1,6 @@
 ### Download
 
-* _Game of Whales Unity SDK_ is avaliable as an Unity Package. Download the Unity SDK Package [here](http://liara.gameofwhales.com/#/).
+* _Game of Whales Unity SDK_ is avaliable as an Unity Package. Download the Unity SDK Package [here](https://github.com/Game-of-whales/GOW-SDK-UNITY).
 
     > _Game of Whales Unity SDK_ is avaliable only for **Unity 5**.
 
