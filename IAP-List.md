@@ -1,6 +1,6 @@
 Information about purchases is displayed in the IAP List.
 
-![](https://github.com/amironicheva/testrepo/blob/master/images/kpi_22.png)
+![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/kpi_22.png)
 
 In this list you can see information about:
 * Player's name
@@ -15,5 +15,5 @@ To search the purchases use the _Search line_.
 
 When you click on the purchase in the list the player card opens.
 
-![](https://github.com/amironicheva/testrepo/blob/master/images/kpi_23.png)
+![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/kpi_23.png)
 
