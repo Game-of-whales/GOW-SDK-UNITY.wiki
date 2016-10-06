@@ -15,10 +15,11 @@
     >To enable the service go to **Window >> Services**, click _In-App Purchasing_, answer the question about age requirements, press **Enable** on the next step, after that press **Import**. After that you can see _UnityPurchasing_ folder in _Project_ window. 
 
     > ![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/setup_5.png)
-![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/setup_9.png)
-![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/setup_6.png)
-![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/setup_7.png)
-![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/setup_8.png)
+
+![](http://gameofwhales.com/static/images/documentation/setup_9.png)
+![](http://gameofwhales.com/static/images/documentation/setup_6.png)
+![](http://gameofwhales.com/static/images/documentation/setup_7.png)
+![](http://gameofwhales.com/static/images/documentation/setup_8.png)
 
 
 ### Import the SDK Unity package
@@ -27,21 +28,21 @@
 
 * Check all files and press **Import**
 
-    ![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/setup_1.png)
+    ![](http://gameofwhales.com/static/images/documentation/setup_1.png)
 
 ### Adding a gameobject
 
 * In the Unity editor add a new gameobject: go to **GameObject >> Create Empty**.
 
-    ![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/setup_2.png)
+    ![](http://gameofwhales.com/static/images/documentation/setup_2.png)
 
 * Add Gow component for this object: select the object, go to **Component >> Scripts >> Gow**.
 
-    ![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/setup_3.png) 
+    ![](http://gameofwhales.com/static/images/documentation/setup_3.png) 
 
 * Fill information about your game key.
 
-    ![](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/docs/setup_4.png) 
+    ![](http://gameofwhales.com/static/images/documentation/setup_4.png) 
 
 > You can find your game key on the [[game settings|GAME]] page.
 
