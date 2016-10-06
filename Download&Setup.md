@@ -15,7 +15,6 @@
     >To enable the service go to **Window >> Services**, click _In-App Purchasing_, answer the question about age requirements, press **Enable** on the next step, after that press **Import**. After that you can see _UnityPurchasing_ folder in _Project_ window. 
 
     > ![](http://gameofwhales.com/static/images/documentation/setup_5.png)
-
 ![](http://gameofwhales.com/static/images/documentation/setup_9.png)
 ![](http://gameofwhales.com/static/images/documentation/setup_6.png)
 ![](http://gameofwhales.com/static/images/documentation/setup_7.png)
