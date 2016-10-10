@@ -14,11 +14,11 @@ You can submit information about your game purchases to the **Game of Whales Sys
 
     public static SpecialOffers.Replacement GetReplacement(Product product)
     public static SpecialOffers.Replacement GetReplacement(string productId)
-| Field | Type | Required | Description |
-| ----- |---- | --- | --- |
-| productId | string | yes | Purchased product ID |
-| product | Product | yes | Purchased product |
-| replacement | Replacement | returned | A special offer with lowest price |
+| Field | Type | Required | Returned | Description |
+| ----- |---- | --- | --- |--- |
+| productId | string | yes | no | Purchased product ID |
+| product | Product | yes | no | Purchased product |
+| replacement | Replacement | no | yes | A special offer with lowest price |
 
 Run your game. The information about it began to collect and display on the [[dashboard|http://liara.gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
 
