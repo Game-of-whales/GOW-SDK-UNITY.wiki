@@ -1,4 +1,4 @@
-* [[Home|Home]]
+[[Home|Home]]
 
 # Setup
 * [[Download&Setup|Download&Setup]]
