@@ -8,7 +8,7 @@ In order to start working with the **Game of Whales System** you should initiali
 | ----- |---- | --- | --- |
 | productIds | array of strings | no | Array of purchased products ID |
 
-Run your game. The information about it began to collect and display on the [[dashboard|http://liara.gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
+Run your game. The information about it began to be collected and displayed on the [[dashboard|http://liara.gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
 
 ***
 
