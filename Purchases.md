@@ -20,6 +20,6 @@ You can submit information about your game purchases to the **Game of Whales Sys
 | product | Product | yes | no | Purchased product |
 | replacement | Replacement | no | yes | A special offer with lowest price |
 
-Run your game. The information about it began to collect and display on the [[dashboard|http://liara.gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
+Run your game. The information about it began to be collected and displayed on the [[dashboard|http://liara.gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
 
 ***
