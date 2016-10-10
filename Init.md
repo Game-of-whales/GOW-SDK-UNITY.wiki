@@ -1,4 +1,4 @@
-### Init system
+### Initialization system
 
 In order to start working with the **Game of Whales System** you should initialize it. For this call the following method of class _GameOfWhales.Gow_:
 
