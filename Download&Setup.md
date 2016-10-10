@@ -11,7 +11,7 @@
 
 * In the Unity editor you should enable the In-App Purchasing service.
 
-* You should register your project in the Firebase console. It's necessary for correctly work of push notifications.
+* You should register your project in the Firebase console. It's necessary for correct work of push notifications.
 
 ### Import the SDK Unity package
 
