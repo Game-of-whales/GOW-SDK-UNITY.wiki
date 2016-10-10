@@ -1,5 +1,6 @@
 # Setup
 * [[Download&Setup|Download&Setup]]
+* [[Settings|Settings]]
 
 # Dashboard
 
