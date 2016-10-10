@@ -11,3 +11,5 @@ In order to start working with the **Game of Whales System** you should initiali
 Run your game. The information about it began to collect and display on the [[dashboard|http://liara.gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
 
 ***
+
+[[NEXT &rarr;|Purchases]]
