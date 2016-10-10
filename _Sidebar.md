@@ -2,6 +2,10 @@
 * [[Download&Setup|Download&Setup]]
 * [[Settings|Settings]]
 
+# Use
+* [[Initialization|Init]]
+* [[Purchases|Purchases]]
+
 # Dashboard
 
 * [[Dashboard|Dashboard]]
