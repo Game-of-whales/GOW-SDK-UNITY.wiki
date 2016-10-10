@@ -9,58 +9,64 @@
 
 * Head over [here](http://gameofwhales.com/#/), have a short registration, [[register|http://liara.gameofwhales.com/#/documentation/game]] your game and get your game key.
 
+* In the Unity editor you should enable the In-App Purchasing service.
 
-* In the Unity editor enable the _In-App Purchasing_ service. If you have this services enabled, just skip to next step. 
-
-    >To enable the service go to **Window >> Services**, click _In-App Purchasing_, answer the question about age requirements, press **Enable** on the next step, after that press **Import**. After that you can see _UnityPurchasing_ folder in _Project_ window. 
-
-    > ![](http://gameofwhales.com/static/images/documentation/setup_5.png)
-![](http://gameofwhales.com/static/images/documentation/setup_9.png)
-![](http://gameofwhales.com/static/images/documentation/setup_6.png)
-![](http://gameofwhales.com/static/images/documentation/setup_7.png)
-![](http://gameofwhales.com/static/images/documentation/setup_8.png)
-
+* You should register your project in the Firebase console. It's necessary for correctly work of push notifications.
 
 ### Import the SDK Unity package
 
-* In the Unity editor go to **Asserts >> Import Package >> Custom Package** and browse to the package location on your hard disk.
+* In the Unity editor go to **Assets >> Import Package >> Custom Package** and browse to the package location on your hard disk.
 
 * Check all files and press **Import**
 
     ![](http://gameofwhales.com/static/images/documentation/setup_1.png)
 
-### Adding a gameobject
+### Settings
 
-* In the Unity editor add a new gameobject: go to **GameObject >> Create Empty**.
+* In the Unity editor menu: go to **Assets >> Game of Whales >> Settings**.
 
-    ![](http://gameofwhales.com/static/images/documentation/setup_2.png)
-
-* Add Gow component for this object: select the object, go to **Component >> Scripts >> Gow**.
-
-    ![](http://gameofwhales.com/static/images/documentation/setup_3.png) 
-
-* Fill information about your game key.
+* Fill information about your game key, android game id and android game key.
 
     ![](http://gameofwhales.com/static/images/documentation/setup_4.png) 
 
-> You can find your game key on the [[game settings|GAME]] page.
+> You can find your 
+* _Game key_ on the [[game settings|GAME]] page
+* _Android Game Id_ in the _Firebase Console_
+* _Android Public Key_ in the _Google Play Developer Console_
 
+### Init system
+
+In order to start working with the **Game of Whales System** you should initialize it. For this call the following method of class _GameOfWhales.Gow_:
+
+    public static void Init(string[] productIds = null)
+
+| Field | Type | Required | Description |
+| ----- |---- | --- | --- |
+| productIds | array of strings | no | Array of purchased products ID |
+
+Run your game. The information about it began to collect and display on the [[dashboard|Dashboard]]. In a few days you will get data for analyzing.
 
 ### Tracking purchases 
 
 You can submit information about your game purchases to the **Game of Whales System**. For this call the following method when you make a purchase:
 
-    public void RegisterPurchase(string productId, string currency, float price,
-    string transactionId, string receipt)  
+    public static void Buy(string productId)
+    public static void Buy(Product product)
+    public static void Buy(SpecialOffers.Replacement replacement)
 
 | Field | Type | Required | Description |
 | ----- |---- | --- | --- |
 | productId | string | yes | Purchased product ID |
-| currency | string | yes | Currency code (for example, _USD_) |
-| price | float | yes | Purchase price |
-| transactionId | string | yes | Purchase transaction Id |
-| receipt| string | yes | Purchase receipt |
+| product | Product | yes | Purchased product |
+| replacement | SpecialOffers.Replacement | yes | Product's replacement. To get available replacements you should use _GetReplacements_ method |
 
+    public static SpecialOffers.Replacement GetReplacement(Product product)
+    public static SpecialOffers.Replacement GetReplacement(string productId)
+| Field | Type | Required | Description |
+| ----- |---- | --- | --- |
+| productId | string | yes | Purchased product ID |
+| product | Product | yes | Purchased product |
+| replacement | Replacement | returned | A special offer with lowest price |
 
 Run your game. The information about it began to collect and display on the [[dashboard|Dashboard]]. In a few days you will get data for analyzing.
 
