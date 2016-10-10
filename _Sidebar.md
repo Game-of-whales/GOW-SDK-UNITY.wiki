@@ -1,3 +1,5 @@
+* [[Home|Home]]
+
 # Setup
 * [[Download&Setup|Download&Setup]]
 * [[Settings|Settings]]
