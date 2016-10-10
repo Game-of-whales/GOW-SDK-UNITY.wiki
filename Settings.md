@@ -12,3 +12,5 @@
 * _Android Public Key_ in the _Google Play Developer Console_
 
 ***
+
+[[NEXT &rarr;|Init]]
