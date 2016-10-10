@@ -1,10 +1,6 @@
 # Setup
 * [[Download&Setup|Download&Setup]]
 
-# Game registration
-* [[Studio|STUDIO]]
-* [[Game|Game]]
-
 # Dashboard
 
 * [[Dashboard|Dashboard]]
