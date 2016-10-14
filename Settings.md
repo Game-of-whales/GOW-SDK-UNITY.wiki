@@ -7,7 +7,7 @@
     ![](http://gameofwhales.com/static/images/documentation/setup_4.png) 
 
 > You can find your 
-* _Game key_ on the [[game settings|http://liara.gameofwhales.com/#/documentation/game]] page
+* _Game key_ on the [[game settings|http://gameofwhales.com/#/documentation/game]] page
 * _Android Game Id_ in the _Firebase Console_
 * _Android Public Key_ in the _Google Play Developer Console_
 
