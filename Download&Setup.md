@@ -7,7 +7,7 @@
 
 ### Preparing to import
 
-* Head over [here](http://gameofwhales.com/#/), have a short registration, [[register|http://liara.gameofwhales.com/#/documentation/game]] your game and get your game key.
+* Head over [here](http://gameofwhales.com/#/), have a short registration, [[register|http://gameofwhales.com/#/documentation/game]] your game and get your game key.
 
 * In the Unity editor you should enable the In-App Purchasing service.
 
