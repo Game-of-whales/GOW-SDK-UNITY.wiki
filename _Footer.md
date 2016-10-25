@@ -1,0 +1,1 @@
+Go to [[documentation about the Game of Whales system|http://gameofwhales.com/#/documentation/home]] 
