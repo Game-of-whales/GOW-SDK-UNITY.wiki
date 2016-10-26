@@ -9,9 +9,9 @@
 
 * Head over [here](http://gameofwhales.com/#/), have a short registration, [[register|http://gameofwhales.com/#/documentation/game]] your game and get your game key.
 
-* In the Unity editor you should [[enable|How to enable the In-App Purchasing service]] the In-App Purchasing service.
+* In the Unity editor you should [[enable|How to enable the In-App Purchasing service]] the _In-App Purchasing service_.
 
-* You should register your project in the Firebase console. It's necessary for correct work of push notifications.
+* You should register your project in the [_Firebase console_](https://console.firebase.google.com). It's necessary for correct work of push notifications.
 
 ### Import the SDK Unity package
 
