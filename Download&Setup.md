@@ -7,7 +7,8 @@
 
 ### Preparing to import
 
-* Head over [here](http://gameofwhales.com/#/), have a short registration, [[register|http://gameofwhales.com/#/documentation/game]] your game and get your game key.
+* Head over [here](http://gameofwhales.com/#/), have a short registration, [[register|http://gameofwhales.com/#/documentation/game]] your game and set it's parameters.
+
 
 * In the Unity editor you should [[enable|How to enable the In-App Purchasing service]] the _In-App Purchasing service_.
 
