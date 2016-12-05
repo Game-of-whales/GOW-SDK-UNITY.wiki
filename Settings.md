@@ -14,7 +14,7 @@
 
  * Check that on the _General_ tab of _Xcode_ value _Optional_ is set for _UserNotifications.framework_ item.
 
- * Check that on the _Capabilities_ tab of _Xcode_ _Push Notifications_ capability is turned on.
+ * Check that on the _Capabilities_ tab of _Xcode_ capability _Push Notifications_ is turned on.
 
   
 ***
