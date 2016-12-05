@@ -8,7 +8,7 @@
 
 * Choose your game and click **Select**.
 
-* All necessary data will be retrieved automatically from the **The Game of Whales System**. You can change it, if your need. 
+* All necessary data will be retrieved automatically from the **The Game of Whales System**. You can change it, if you need. 
 
 * If you will build your project for _iOS_ you need to do some additional steps:
 
