@@ -11,6 +11,23 @@ In order to start working with the **Game of Whales System** you should initiali
 | customStoreListener | IStoreListener | no | You are using an instance of StoreListener that processes purchasing related events|
 | configurationBuilder | ConfigurationBuilder | yes | Unity IAP configuration |
 
+
+For example, you can make a call like this:
+
+    void Start() {
+			_coins = 1000;
+			Gow.Initialized += Initialized;
+			var products = _infos.Select(i => i.name).ToArray();
+			Gow.Init(products);
+			foreach (Transform child in _layout.transform) {
+				Destroy(child.gameObject);
+			}
+			StartCoroutine(C_Consume());
+
+		}
+
+After the unity package import you can find example of **Game of Whales System** sdk use in the following folder: **Plugins** >> **GameOfWhales** >> **Example**.   
+
 Run your game. The information about it began to be collected and displayed on the [[dashboard|http://gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
 
 ***
