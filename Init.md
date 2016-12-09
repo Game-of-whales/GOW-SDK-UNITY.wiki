@@ -26,7 +26,7 @@ For example, you can make a call like this:
 
 		}
 
->After the unity package import you can find example of **Game of Whales System** sdk use in the following folder: **Plugins** >> **GameOfWhales** >> **Example**.   
+>After the unity package import you can find code example in the following folder: **Plugins** >> **GameOfWhales** >> **Example**.   
 
 Run your game. The information about it began to be collected and displayed on the [[dashboard|http://gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
 
