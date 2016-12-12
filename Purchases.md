@@ -1,24 +1,65 @@
 ### Tracking purchases 
 
 You can submit information about your game purchases to the **Game of Whales System**. For this call the following method when you make a purchase:
-
-    public static void Buy(string productId)
-    public static void Buy(Product product)
-    public static void Buy(SpecialOffers.Replacement replacement)
-
+```C#
+public static void Buy(string productId)
+public static void Buy(Product product)
+public static void Buy(SpecialOffers.Replacement replacement)
+```
 | Field | Type | Required | Description |
 | ----- |---- | --- | --- |
 | productId | string | yes | Purchased product ID |
 | product | Product | yes | Purchased product |
 | replacement | SpecialOffers.Replacement | yes | Product's replacement. To get available replacements you should use _GetReplacements_ method |
 
-    public static SpecialOffers.Replacement GetReplacement(Product product)
-    public static SpecialOffers.Replacement GetReplacement(string productId)
+**For example:**
+```C#
+public void OnClick() {
+			AudioSource.PlayClipAtPoint(_tap, Vector3.zero);
+
+			if (_replacement != null) {
+
+				Gow.Buy(_replacement);
+			
+           } else {
+				
+                Gow.Buy(info.name);
+
+			}
+		}
+
+```
+
+
+```C#
+public static SpecialOffers.Replacement GetReplacement(Product product)
+public static SpecialOffers.Replacement GetReplacement(string productId)
+```
 | Field | Type | Required | Returned | Description |
 | ----- |---- | --- | --- |--- |
 | productId | string | yes | no | Purchased product ID |
 | product | Product | yes | no | Purchased product |
 | replacement | Replacement | no | yes | A special offer with lowest price |
+
+**For example:**
+```C#
+public void UpdateView() {
+			if (!info)
+				return;
+			_coins.text = info.coins.ToString();
+			_price.text = "$" + info.price.ToString();
+			_icon.sprite = info.icon;
+			_so.enabled = false;
+		
+			_replacement = Gow.GetReplacement(info.name);
+			
+            if (_replacement != null) {
+				Debug.Log("Best price");
+				_so.enabled = true;
+				price.text = "$" + replacement.price.ToString("#.##");
+			}
+		}
+```
 
 
 >After the unity package import you can find code example in the following folder: **Plugins** >> **GameOfWhales** >> **Example**.   
