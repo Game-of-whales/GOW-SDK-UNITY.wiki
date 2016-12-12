@@ -2,9 +2,10 @@
 
 In order to start working with the **Game of Whales System** you should initialize it. For this call the following method of class _GameOfWhales.Gow_:
 
-    public static void Init(string[] productIds= null, IStoreListener customStoreListener=null)
-    public static void Init(ConfigurationBuilder configurationBuilder, IStoreListener customStoreListener=null)
-
+```C#
+public static void Init(string[] productIds= null, IStoreListener customStoreListener=null)
+public static void Init(ConfigurationBuilder configurationBuilder, IStoreListener customStoreListener=null)
+```
 | Field | Type | Required | Description |
 | ----- |---- | --- | --- |
 | productIds | Array of strings | no | Array of purchased products ID |
@@ -12,7 +13,7 @@ In order to start working with the **Game of Whales System** you should initiali
 | configurationBuilder | ConfigurationBuilder | yes | Unity IAP configuration |
 
 
-For example, you can make a call like this:
+**For example**, you can make a call like this:
 
 ```C#
 void Start() {
