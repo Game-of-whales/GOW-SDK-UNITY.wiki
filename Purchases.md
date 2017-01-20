@@ -69,8 +69,8 @@ public static void GetSpecialOffers(System.Action complete, System.Action<string
 ```
 | Field | Type | Required | Description |
 | ----- |---- | --- | --- |
-| complete| System.Action | yes | action for success callback |
-| failed | System.Action | yes | action for failed callback |
+| complete| System.Action | yes | Action for success callback |
+| failed | System.Action | yes | Action for failed callback |
 
 
 **For example:**
