@@ -61,27 +61,6 @@ public void UpdateView() {
 		}
 ```
 
-
-All special offers are delivered on the login event. To get special offers at another time you should add the following method to the appropriate part of your application.     
-
-```C#
-public static void GetSpecialOffers(System.Action complete, System.Action<string> failed)
-```
-| Field | Type | Required | Description |
-| ----- |---- | --- | --- |
-| complete| System.Action | yes | Action for success callback |
-| failed | System.Action | yes | Action for failed callback |
-
-
-**For example:**
-```C#
-public void GetSpecialOffers() {
-            Gow.GetSpecialOffers(() => {
-    Initialized();
-   }, error => { });
-        }
-```
-
 >After the unity package import you can find code example in the following folder: **Plugins** >> **GameOfWhales** >> **Example**.   
 
 Run your game. The information about it began to be collected and displayed on the [[dashboard|http://gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
