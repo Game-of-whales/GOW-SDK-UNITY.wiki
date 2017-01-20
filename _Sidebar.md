@@ -7,3 +7,5 @@
 # Use
 * [[Initialization|Init]]
 * [[Purchases|Purchases]]
+* [[Classes definitions|Classes definitions]]
+
