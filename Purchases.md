@@ -79,7 +79,7 @@ public void GetSpecialOffers() {
         }
 ```
 
-If _GetSpecialOffers()_ callback is completed, _Gow.Initialized_ method is called. So if you need to get information about successful calls of _GetSpecialOffers()_ method, you should subscribe _Gow.Initialized_ event. 
+After successful _GetSpecialOffers()_ callback, _Gow.Initialized_ method is called. So if you need to get information about successful calls of _GetSpecialOffers()_ method, you should subscribe _Gow.Initialized_ event. 
 
 >After the unity package import you can find code example in the following folder: **Plugins** >> **GameOfWhales** >> **Example**.   
 
