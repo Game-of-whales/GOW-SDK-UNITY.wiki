@@ -66,3 +66,5 @@ public void UpdateView() {
 Run your game. The information about it began to be collected and displayed on the [[dashboard|http://gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
 
 ***
+
+[[NEXT &rarr;|Classes definitions]]
