@@ -20,7 +20,7 @@
 
 * Also you should check some options:
 
- * _Autosubscribe to notification_ - if this option is active, your app will be automatically subscribed to push notifications. In another case you should do this [[manually|Subscribe to push notifications]]. It's available since 1.0.6 unity sdk.
+ * _Autosubscribe to notifications_ - if this option is active, your app will be automatically subscribed to push notifications. In another case you should do this [[manually|Subscribe to push notifications]]. It's available since 1.0.6 unity sdk.
 
 * If you will build your project for _iOS_ you need to do some additional steps:
 
