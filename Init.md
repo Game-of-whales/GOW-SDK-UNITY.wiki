@@ -37,4 +37,4 @@ Run your game. The information about it began to be collected and displayed on t
 
 ***
 
-[[NEXT &rarr;|Purchases]]
+[[NEXT &rarr;|Subscribe to push notifications]]
