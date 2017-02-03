@@ -20,6 +20,8 @@
 
 * Also you should check some options:
 
+ * _Autoconfirm purchase_ - if this option is active, purchases' transactions will be completed automatically. In another case you should close them manually.
+ * _Autoconfirm purchase when error_ - if this option is active, purchases' transactions will be completed even if there are errors on **Game of Whales** side.
  * _Autosubscribe to notifications_ - if this option is active, your app will be automatically subscribed to push notifications. In another case you should do this [[manually|Subscribe to push notifications]]. It's available since 1.0.6 unity sdk.
 
 * If you will build your project for _iOS_ you need to do some additional steps:
