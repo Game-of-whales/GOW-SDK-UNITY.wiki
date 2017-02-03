@@ -18,6 +18,9 @@
 
     ![](http://gameofwhales.com/static/images/documentation/setup_13.png) 
 
+* Also you should check some options:
+* * _Autosubscribe to notification_ - if this option is marked your app will be automatically subscribed to push notifications. In another case you should do this manually.   
+
 * If you will build your project for _iOS_ you need to do some additional steps:
 
  * Check that on the _General_ tab of _Xcode_ value _Optional_ is set for _UserNotifications.framework_ item.
