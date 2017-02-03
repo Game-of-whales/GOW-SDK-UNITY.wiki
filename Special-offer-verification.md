@@ -5,7 +5,7 @@ If a special offer purchase is successful, SDK sends some encrypted information 
 
 **Game of Whales** uses _AES-256-CTR_ encryption algorithm and also _Special Offer Payload Key_.
 
-You can find your _Special Offer Payload Key_ on the [[_Game Settings_|http://gameofwhales.com/#/documentation/game]] page in **Game of Whales System**.
+You can find your _Special Offer Payload Key_ on the [[Game Settings|http://gameofwhales.com/#/documentation/game]] page in **Game of Whales System**.
 
 >You should only apply _Special Offer Payload Key_ if your game has a server side component. Due to security concerns you should never store _Special Offer Payload Key_ on the client side.
 
