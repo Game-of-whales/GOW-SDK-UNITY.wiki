@@ -7,5 +7,6 @@
 # Use
 * [[Initialization|Init]]
 * [[Purchases|Purchases]]
+* [[Special offer verification]]
 * [[Classes definitions|Classes definitions]]
 
