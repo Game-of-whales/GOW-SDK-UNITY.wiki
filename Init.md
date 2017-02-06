@@ -13,7 +13,7 @@ public static void Init(ConfigurationBuilder configurationBuilder, IStoreListene
 | configurationBuilder | ConfigurationBuilder | yes | Unity IAP configuration |
 
 
-**For example**, you can make a call like this:
+**For example**, your call can be like this:
 
 ```C#
 void Start() {
