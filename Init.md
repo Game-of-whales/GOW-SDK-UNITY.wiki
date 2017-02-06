@@ -9,7 +9,7 @@ public static void Init(ConfigurationBuilder configurationBuilder, IStoreListene
 | Field | Type | Required | Description |
 | ----- |---- | --- | --- |
 | productIds | Array of strings | no | Array of purchased products ID |
-| customStoreListener | IStoreListener | no | You are using an instance of StoreListener that processes purchasing related events|
+| customStoreListener | IStoreListener | no | An instance of StoreListener that processes purchasing related events|
 | configurationBuilder | ConfigurationBuilder | yes | Unity IAP configuration |
 
 
