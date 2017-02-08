@@ -12,9 +12,7 @@ If you don't want to subscribe automatically, you should uncheck _Autosubscribe 
 
 ```
 
-If your app hasn't been subscribed to push notification yet, the players with iOS will see an offer to subscribe.
-
-If player declines the offer four times, the offer will stop to send to this player. He can get it again only after reset his device's settings to factory settings.
+If your app hasn't been subscribed to push notification yet, the players with iOS will see an alert with offer to subscribe. When player responses to it, the alert won't be shown again till player will reset his device to factory settings or till he will have your app as uninstalled during one or more days. (according to [Apple Technical Notes](https://developer.apple.com/library/content/technotes/tn2265/_index.html#//apple_ref/doc/uid/DTS40010376-CH1-TNTAG42), chapter _Resetting the Push Notifications Permissions Alert on iOS_)
 
  
 ***
