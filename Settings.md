@@ -24,15 +24,6 @@
  * _Autoconfirm purchase when error_ - if this option is active, purchases' transactions will be completed even if there are errors on **Game of Whales** side.
  * _Autosubscribe to notifications_ - if this option is active, your app will be automatically subscribed to push notifications. In another case you should do this [[manually|Subscribe to push notifications]]. It's available since 1.0.6 unity sdk.
 
-* If you will build your project for _iOS_ you need to do some additional steps:
-
- * Check that on the _General_ tab of _Xcode_ value _Optional_ is set for _UserNotifications.framework_ item.
-
-    ![](http://gameofwhales.com/static/images/documentation/setup_14.png)
-
- * Check that on the _Capabilities_ tab of _Xcode_ capability _Push Notifications_ is turned on.
-
-    ![](http://gameofwhales.com/static/images/documentation/setup_15.png)
  
 ***
 
