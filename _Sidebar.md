@@ -6,7 +6,7 @@
 
 # Use
 * [[Initialization|Init]]
-* [[Subscribe to push notifications]]
+* [[Notifications|Subscribe to push notifications]]
 * [[Purchases|Purchases]]
 * [[Special offer verification]]
 * [[Classes definitions|Classes definitions]]
