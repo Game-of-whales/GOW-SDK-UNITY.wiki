@@ -8,7 +8,7 @@
 
 * Head over [here](http://gameofwhales.com/#/), have a short registration, [[register|http://gameofwhales.com/#/documentation/game]] your game and set it's parameters.
 
-    ![](http://gameofwhales.com/static/images/documentation/setup_3.png)
+    ![](http://gameofwhales.com/static/images/documentation/game_5.png)
 
 | Field | Description | How to get |
 | ----- |---- | --- |
