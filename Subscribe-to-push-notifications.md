@@ -16,6 +16,9 @@ If a player hasn’t yet approved to receive push notifications from your app, p
 
 
 # Notification events
+
+>It is available since unity sdk 1.0.7
+
 If you use push notifications you should subscribe to _GoW.NotificationsRecieved_ and _GoW.CurrentNotificationRecieved_ events. You will get notifications to process and after the finish of processing you should remove them.
 
 ```C#
