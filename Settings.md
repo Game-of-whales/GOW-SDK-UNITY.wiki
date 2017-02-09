@@ -2,7 +2,7 @@
 
 * In the Unity editor menu: go to **Assets >> Game of Whales >> Settings**.
 
-* Log in using your account for **The Game of Whales System**.
+* Log in using your account for **The Game of Whales**.
 
     ![](http://gameofwhales.com/static/images/documentation/setup_10.png)
 
@@ -14,9 +14,17 @@
 
     ![](http://gameofwhales.com/static/images/documentation/setup_12.png)
 
-* All necessary data will be retrieved automatically from the **The Game of Whales System**. You can change it, if you need.
+* If you has specified your game settings in **The Game of Whales**, all necessary data will be retrieved automatically.
 
     ![](http://gameofwhales.com/static/images/documentation/setup_13.png) 
+
+    You also can fill out some settings manually.
+
+| Field | Description | How to get |
+| ----- |---- | --- |
+| Firebase Sender Id | _Sender ID_ in [Firebase console](https://console.firebase.google.com/) | Create a Firebase project in the [Firebase console](https://console.firebase.google.com/), if you don't already have one. <br>Add your app in this project, if you don't already do it. You should add different apps for _Android_ and for _iOS_. <br> Open your app's settings and go to _CLOUD MESSAGING_ tab. <br>Copy _Sender ID_ and paste it to the appropriate field.|
+| Android Public Key | _License Key_ in [Google Play Developer Console](https://play.google.com) | Add your game in [Google Play Developer Console](https://play.google.com). <br> Copy YOUR LICENCE KEY FOR THIS APPLICATION and paste it to appropriate field. |
+
 
 * Also you should check some options:
 
