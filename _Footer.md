@@ -1,1 +1,1 @@
-Go to [[documentation about the Game of Whales service|http://gameofwhales.com/#/documentation/setup]] 
+Go to [[documentation about Game of Whales service|http://gameofwhales.com/#/documentation/setup]] 
