@@ -5,4 +5,10 @@ In this wiki you can find out only [[SDK details of the implementation|Download&
 You can find [[documentation|http://gameofwhales.com/#/documentation/setup]] about **Game of Whales** service on our [[site|http://gameofwhales.com]].
 
 ***
-[[NEXT &rarr;|Download&Setup]]
+* [[Download & setup|Download&Setup]]
+* [[Settings]]
+* [[Initialization|Init]]
+* [[Notifications|Subscribe to push notifications]]
+* [[Purchases]]
+* [[Special offer verification]]
+* [[Classes definitions]]
