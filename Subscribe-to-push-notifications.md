@@ -21,7 +21,8 @@ If a player hasn’t yet approved to receive push notifications from your app, p
 If you use push notifications you should subscribe to _GoW.NotificationsRecieved_ and _GoW.CurrentNotificationRecieved_ events. You will get notifications to process and after the finish of processing you should remove them.
 
 ```C#
-Gow.CurrentNotificationRecieved(GowNotification notification, System.Action<GowNotification> removeNotification)
+Gow.CurrentNotificationRecieved(GowNotification notification, 
+                 System.Action<GowNotification> removeNotification)
 ```
 
 | Field | Type | Required | Description |
@@ -31,7 +32,8 @@ Gow.CurrentNotificationRecieved(GowNotification notification, System.Action<GowN
 
 **For example:**
 ```C#
-Gow.CurrentNotificationRecieved += (GowNotification notification, System.Action<GowNotification> removeNotification) => {
+Gow.CurrentNotificationRecieved += (GowNotification notification, 
+                     System.Action<GowNotification> removeNotification) => {
   //Your event handler for notification
   removeNotification(notification);//Remove notification
 };
