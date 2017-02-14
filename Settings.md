@@ -2,7 +2,7 @@
 
 * In the Unity editor menu: go to **Assets >> Game of Whales >> Settings**.
 
-* Log in using your account for **The Game of Whales**.
+* Log in using your account for **Game of Whales**.
 
     ![](http://gameofwhales.com/static/images/documentation/setup_10.png)
 
@@ -14,7 +14,7 @@
 
     ![](http://gameofwhales.com/static/images/documentation/setup_12.png)
 
-* If you has specified your game settings in **The Game of Whales**, all necessary data will be retrieved automatically.
+* If you has specified your game settings in **Game of Whales**, all necessary data will be retrieved automatically.
 
     ![](http://gameofwhales.com/static/images/documentation/setup_13.png) 
 
