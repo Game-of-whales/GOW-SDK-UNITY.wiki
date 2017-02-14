@@ -40,7 +40,8 @@ Gow.CurrentNotificationRecieved += (GowNotification notification,
 ```
 
 ```C#
-Gow.NotificationsRecieved(GowNotification[] notifications, System.Action<GowNotification> removeNotification)
+Gow.NotificationsRecieved(GowNotification[] notifications, 
+             System.Action<GowNotification> removeNotification)
 ```
 
 | Field | Type | Required | Description |
@@ -50,7 +51,8 @@ Gow.NotificationsRecieved(GowNotification[] notifications, System.Action<GowNoti
 
 **For example:**
 ```C#
-Gow.NotificationsRecieved += (GowNotification[] notifications, System.Action<GowNotification> removeNotification) => {
+Gow.NotificationsRecieved += (GowNotification[] notifications, 
+                 System.Action<GowNotification> removeNotification) => {
   foreach (GowNotification n in notifications) {
     //Your event handler for notification
     removeNotification(n);//Remove notification 
