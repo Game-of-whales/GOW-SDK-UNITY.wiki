@@ -32,7 +32,9 @@
  * _Autoconfirm purchase when error_ - if this option is active, purchases' transactions will be completed even if there are errors on **Game of Whales** side.
  * _Autosubscribe to notifications_ - if this option is active, your app will be automatically subscribed to push notifications. In another case you should do this [[manually|Subscribe to push notifications]]. It's available since 1.0.6 unity sdk.
 
- 
+
+
+So, now we are ready to make small changes in project code. How to init GOW SDK read next chapter. 
 ***
 
 [[NEXT &rarr;|Init]]
