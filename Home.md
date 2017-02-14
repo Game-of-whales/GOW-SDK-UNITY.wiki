@@ -1,6 +1,8 @@
-**Game of whales** is a monetization optimizer. It offers the secret tools of the top grossing companies to everyone in a no brainer free to try model. Try Game of whales today and get much better revenues starting tomorrow.
+**Game of Whales** is a monetization optimizer. It offers the secret tools of the top grossing companies to everyone in a no brainer free to try model. Try **Game of Whales** today and get much better revenues starting tomorrow.
 
-In this document you can find out only SDK details of the implementation. You can find full [[documentation|http://gameofwhales.com/#/documentation/home]] on our [[site|http://gameofwhales.com]]
+In this wiki you can find out only [[SDK details of the implementation|Download&Setup]].
+
+You can find [[documentation|http://gameofwhales.com/#/documentation/setup]] about **Game of Whales** service on our [[site|http://gameofwhales.com]].
 
 ***
 [[NEXT &rarr;|Download&Setup]]
