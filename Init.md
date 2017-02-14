@@ -2,17 +2,21 @@
 
 Previous steps we added SDK to project, and made connection to gameofwhales.com. Now we are ready to init SDK in code. 
 
-SDK implemented like middleware and working on UnityPurchasing system.
+SDK implemented like middleware and working on UnityPurchasing system. In order to start working with the **Game of Whales** you should initialize it. For this call the following method of class _GameOfWhales.Gow_:
 
-In order to start working with the **Game of Whales** you should initialize it. For this call the following method of class _GameOfWhales.Gow_:
+If you already have purchasing system, you can use following method. Method get your configurationBuilder and your IStoreListener implementation. Method asking gameofwhales.com for additional special offer. Next, method do UnityPurchasing initialization. So, no need to do call UnityPurchasing.Initialize(), our SDK will make it automatically:
+```C#
+public static void Init(ConfigurationBuilder configurationBuilder, 
+                              IStoreListener customStoreListener=null)
+```
+
+If you don't have purchasing system yet, you may be interested other method. It simple initialization by product list:
 
 ```C#
 public static void Init(string[] productIds=null, 
                   IStoreListener customStoreListener=null)
-
-public static void Init(ConfigurationBuilder configurationBuilder, 
-                              IStoreListener customStoreListener=null)
 ```
+
 | Field | Type | Required | Description |
 | ----- |---- | --- | --- |
 | productIds | Array of strings | no | Array of purchased products ID |
