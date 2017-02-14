@@ -3,8 +3,11 @@
 In order to start working with the **Game of Whales** you should initialize it. For this call the following method of class _GameOfWhales.Gow_:
 
 ```C#
-public static void Init(string[] productIds= null, IStoreListener customStoreListener=null)
-public static void Init(ConfigurationBuilder configurationBuilder, IStoreListener customStoreListener=null)
+public static void Init(string[] productIds=null, 
+                  IStoreListener customStoreListener=null)
+
+public static void Init(ConfigurationBuilder configurationBuilder, 
+                              IStoreListener customStoreListener=null)
 ```
 | Field | Type | Required | Description |
 | ----- |---- | --- | --- |
