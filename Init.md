@@ -28,14 +28,13 @@ public static void Init(string[] productIds=null,
 
 ```C#
 void Start() {
-                        //subscribe for finish initialization event
-			Gow.Initialized += Initialized;
-                        //loading product list from resources
-			var products = _infos.Select(i => i.name).ToArray();
-                        //init GOW SDK
-			Gow.Init(products);
-			
-		}
+  //subscribe for finish initialization event
+  Gow.Initialized += Initialized;
+  //loading product list from resources
+  var products = _infos.Select(i => i.name).ToArray();
+  //init GOW SDK
+  Gow.Init(products);
+}
 ```
 
 >After the unity package import you can find code example in the following folder: **Plugins** >> **GameOfWhales** >> **Example**.   
