@@ -15,19 +15,13 @@ public static void Buy(SpecialOffers.Replacement replacement)
 **For example:**
 ```C#
 public void OnClick() {
-			AudioSource.PlayClipAtPoint(_tap, Vector3.zero);
-
-			if (_replacement != null) {
-
-				Gow.Buy(_replacement);
-			
-           } else {
-				
-                Gow.Buy(info.name);
-
-			}
-		}
-
+  AudioSource.PlayClipAtPoint(_tap, Vector3.zero);
+  if (_replacement != null) {
+    Gow.Buy(_replacement);
+  } else {
+    Gow.Buy(info.name);
+  }
+}
 ```
 
 
