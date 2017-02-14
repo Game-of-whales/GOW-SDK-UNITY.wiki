@@ -6,10 +6,9 @@ If you don't want to subscribe automatically, you should uncheck _Autosubscribe 
 
 **For example:**
 ```C#
- public static void SubscribeToNotifications() {
-   Controller.instance.SubscribeToNotifications();
-  }
-
+public static void SubscribeToNotifications() {
+  Controller.instance.SubscribeToNotifications();
+}
 ```
 
 If a player hasn’t yet approved to receive push notifications from your app, players on iOS will still be seeing an alert with a chance to subscribe. Once the player acts on it, this alert won’t be shown again until this player resets his/her device to the factory settings or the app is deleted from the device for more than one day (per [Apple documentation](https://developer.apple.com/library/content/technotes/tn2265/_index.html#//apple_ref/doc/uid/DTS40010376-CH1-TNTAG42), chapter _Resetting the Push Notifications Permissions Alert on iOS_).
@@ -33,11 +32,9 @@ Gow.CurrentNotificationRecieved(GowNotification notification, System.Action<GowN
 **For example:**
 ```C#
 Gow.CurrentNotificationRecieved += (GowNotification notification, System.Action<GowNotification> removeNotification) => {
-
-    //Your event handler for notification
- 
-    removeNotification(notification);//Remove notification
-   };
+  //Your event handler for notification
+  removeNotification(notification);//Remove notification
+};
 ```
 
 ```C#
@@ -52,14 +49,11 @@ Gow.NotificationsRecieved(GowNotification[] notifications, System.Action<GowNoti
 **For example:**
 ```C#
 Gow.NotificationsRecieved += (GowNotification[] notifications, System.Action<GowNotification> removeNotification) => {
-    foreach (GowNotification n in notifications) {
-
-     //Your event handler for notification
-
-     removeNotification(n);//Remove notification 
-    }
-   };
-
+  foreach (GowNotification n in notifications) {
+    //Your event handler for notification
+    removeNotification(n);//Remove notification 
+  }
+};
 ```
  
 ***
