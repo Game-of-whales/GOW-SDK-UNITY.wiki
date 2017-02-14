@@ -10,7 +10,7 @@ public static void Init(ConfigurationBuilder configurationBuilder,
                               IStoreListener customStoreListener=null)
 ```
 
-If you don't have purchasing system yet, you may be interested other method. It simple initialization by product list:
+If you don't have purchasing system yet, other, more simple initialization method may interest you. Method implements simple initialization by product list. You can control your purchases via optional IStoreListener implementation:
 
 ```C#
 public static void Init(string[] productIds=null, 
@@ -28,17 +28,13 @@ public static void Init(string[] productIds=null,
 
 ```C#
 void Start() {
-			_coins = 1000;
+                        //subscribe for finish initialization event
 			Gow.Initialized += Initialized;
+                        //loading product list from resources
 			var products = _infos.Select(i => i.name).ToArray();
-
+                        //init GOW SDK
 			Gow.Init(products);
 			
-            foreach (Transform child in _layout.transform) {
-				Destroy(child.gameObject);
-			}
-			StartCoroutine(C_Consume());
-
 		}
 ```
 
