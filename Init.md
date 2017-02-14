@@ -1,5 +1,9 @@
 ### Initialization system
 
+Previous steps we added SDK to project, and made connection to gameofwhales.com. Now we are ready to init SDK in code. 
+
+SDK implemented like middleware and working on UnityPurchasing system.
+
 In order to start working with the **Game of Whales** you should initialize it. For this call the following method of class _GameOfWhales.Gow_:
 
 ```C#
