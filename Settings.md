@@ -1,6 +1,7 @@
 ### Settings
 
 * In the Unity editor menu: go to **Assets >> Game of Whales >> Settings**.
+[[img/menuItems.png]]
 
 * Log in using your account for **Game of Whales**.
 
