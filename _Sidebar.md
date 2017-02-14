@@ -1,10 +1,10 @@
 [[Home|Home]]
 
-# Setup
+### Setup
 * [[Download&Setup|Download&Setup]]
 * [[Settings|Settings]]
 
-# Use
+### Use
 * [[Initialization|Init]]
 * [[Notifications|Subscribe to push notifications]]
 * [[Purchases|Purchases]]
