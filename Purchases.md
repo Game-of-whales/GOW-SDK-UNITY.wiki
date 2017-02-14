@@ -38,23 +38,21 @@ public static SpecialOffers.Replacement GetReplacement(string productId)
 **For example:**
 ```C#
 public void UpdateView() {
-			if (!info)
-				return;
-			_coins.text = info.coins.ToString();
-			_price.text = "$" + info.price.ToString();
-			_icon.sprite = info.icon;
-			_so.enabled = false;
-		
-			_replacement = Gow.GetReplacement(info.name);
+  if (!info) return;
 			
-            if (_replacement != null) {
-				Debug.Log("Best price");
-				_so.enabled = true;
-				price.text = "$" + replacement.price.ToString("#.##");
-			}
-		}
+  _coins.text = info.coins.ToString();
+  _price.text = "$" + info.price.ToString();
+  _icon.sprite = info.icon;
+  _so.enabled = false;
+  _replacement = Gow.GetReplacement(info.name);
+			
+  if (_replacement != null) {
+    Debug.Log("Best price");
+    _so.enabled = true;
+    price.text = "$" + replacement.price.ToString("#.##");
+  }
+}
 ```
-
 
 All special offers are delivered on the login event. To get special offers at another time you should add the following method to the appropriate part of your application.     
 
@@ -69,8 +67,8 @@ public static void GetSpecialOffers(System.Action<string> failed)
 **For example:**
 ```C#
 public void GetSpecialOffers() {
-            Gow.GetSpecialOffers(error => { });
-        }
+  Gow.GetSpecialOffers(error => { });
+}
 ```
 
 After successful _GetSpecialOffers()_, _Gow.Initialized_ method will be called. So if you need to get information about successful calls of _GetSpecialOffers()_ method, you should subscribe to _Gow.Initialized_ event. If _GetSpecialOffers()_ call fails then fail callback is called. 
