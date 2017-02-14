@@ -1,6 +1,6 @@
 ### Tracking purchases 
 
-You can submit information about your game purchases to the **Game of Whales System**. For this call the following method when you make a purchase:
+You can submit information about your game purchases to the **Game of Whales**. For this call the following method when you make a purchase:
 ```C#
 public static void Buy(string productId)
 public static void Buy(Product product)
