@@ -4,20 +4,20 @@
 
 * Log in using your account for **Game of Whales**.
 
-    ![](http://gameofwhales.com/static/images/documentation/setup_10.png)
-
+    [[img/gowSettings_1.png]]
+ 
 * Choose your studio and click **Select**.
 
-    ![](http://gameofwhales.com/static/images/documentation/setup_11.png)
+    [[img/gowSettings_2.png]]
 
 * Choose your game and click **Select**.
 
-    ![](http://gameofwhales.com/static/images/documentation/setup_12.png)
+    [[img/gowSettings_3.png]]
 
 * If you has specified your game settings in **Game of Whales**, all necessary data will be retrieved automatically.
 
-    ![](http://gameofwhales.com/static/images/documentation/setup_13.png) 
-
+    [[img/gowSettings_4.png]]
+ 
     You also can fill out some settings manually.
 
 | Field | Description | How to get |
