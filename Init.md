@@ -37,7 +37,27 @@ void Start() {
 }
 ```
 
->After the unity package import you can find code example in the following folder: **Plugins** >> **GameOfWhales** >> **Example**.   
+These kinds of initialization provide to report on purchases to <b>Game of Whales</b> automatically. If you want to report on purchases just by yourself, you may use initialization method without parameters (it is available since unity sdk 1.0.9):
+
+```C#
+public static void Init()
+```
+
+You can report on purchases as follows:
+
+```C#
+PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
+        {
+            //Report purchase to GOW
+            Gow.ReportPurchase(e);
+            if (PurchaseCompleted != null) {
+                PurchaseCompleted(e);
+            }
+            return PurchaseProcessingResult.Complete;
+        }
+```
+
+>After the unity package import you can find code examples in the following folder: **Plugins** >> **GameOfWhales** >> **Examples**.  
 
 Run your game. The information about it began to be collected and displayed on the [[dashboard|http://gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
 
