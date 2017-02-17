@@ -37,7 +37,7 @@ void Start() {
 }
 ```
 
-These kinds of initialization provide to report on purchases to <b>Game of Whales</b> automatically. If you want to report on purchases just by yourself, you may use initialization method without parameters (it is available since unity sdk 1.0.9):
+This kind of initialization makes purchases reporting to **Game of Whales** automatic. If you would like to report purchases to GOW by yourself, you may use the initialization method without passing any parameters (it is available on unity sdk 1.0.9 and above):
 
 ```C#
 public static void Init()
