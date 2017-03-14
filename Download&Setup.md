@@ -1,6 +1,6 @@
 ### Download
 
-Download latest package version for Unity 5 from our server: 
+Download latest package version for Unity 5 or above from our server: 
 
 [[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/Unity%205/gow_sdk_1_0_10.unitypackage)
 
