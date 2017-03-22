@@ -50,9 +50,6 @@ PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
         {
             //Report purchase to GOW
             Gow.ReportPurchase(e);
-            if (PurchaseCompleted != null) {
-                PurchaseCompleted(e);
-            }
             return PurchaseProcessingResult.Complete;
         }
 ```
