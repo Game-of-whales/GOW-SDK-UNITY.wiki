@@ -4,7 +4,7 @@ Download latest package version for Unity 5 or above from our server:
 
 [[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-UNITY/blob/master/Unity%205/gow_sdk_1_0_11.unitypackage)
 
-Previous Game of whales SDK versions available in our [repository] (https://github.com/Game-of-whales/GOW-SDK-UNITY).
+Previous Game of whales SDK versions available in our [repository](https://github.com/Game-of-whales/GOW-SDK-UNITY).
 
 ### Registration
 * Head over [here](http://gameofwhales.com/#/), have a short registration, [[register|http://gameofwhales.com/#/documentation/game]] your game and set it's parameters.
