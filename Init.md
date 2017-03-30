@@ -43,7 +43,7 @@ This kind of initialization makes purchases reporting to **Game of Whales** auto
 public static void Init()
 ```
 
-You can report on purchases as follows:
+You can report purchases as follows:
 
 ```C#
 PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
