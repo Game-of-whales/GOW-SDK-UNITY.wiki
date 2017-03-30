@@ -1,16 +1,16 @@
 ### Initialization system
 
-Previous steps we added SDK to project, and made connection to gameofwhales.com. Now we are ready to init SDK in code. 
+On the previous steps, we added the SDK to a project and made a connection to gameofwhales.com. Now we are ready to init the SDK in code.
 
-SDK implemented like middleware and working on UnityPurchasing system. In order to start working with the **Game of Whales** you should initialize it. For this call the following method of class _GameOfWhales.Gow_:
+SDK implemented as a middleware and working on UnityPurchasing system. In order to start working with the **Game of Whales** you should initialize it. To do so, call the following method of class _GameOfWhales.Gow_:
 
-If you already have purchasing system, you can use following method. Method get your configurationBuilder and your IStoreListener implementation. Method asking gameofwhales.com for additional special offer. Next, method do UnityPurchasing initialization. So, no need to do call UnityPurchasing.Initialize(), our SDK will make it automatically:
+If you already have purchasing system, you can use the following method. The method gets your configurationBuilder and your IStoreListener implementation. Method asking gameofwhales.com for an additional special offer. Next, the method does UnityPurchasing initialization. So, no need to do call UnityPurchasing.Initialize(), our SDK will make it automatically:
 ```C#
 public static void Init(ConfigurationBuilder configurationBuilder, 
                               IStoreListener customStoreListener=null)
 ```
 
-If you don't have purchasing system yet, other, more simple initialization method may interest you. Method implements simple initialization by product list. You can control your purchases via optional IStoreListener implementation:
+If you don't have purchasing system yet, other, more simple initialization method may interest you. The method implements simple initialization by product list. You can control your purchases via optional IStoreListener implementation:
 
 ```C#
 public static void Init(string[] productIds=null, 
@@ -37,7 +37,7 @@ void Start() {
 }
 ```
 
-This kind of initialization makes purchases reporting to **Game of Whales** automatic. If you would like to report purchases to GOW by yourself, you may use the initialization method without passing any parameters (it is available on unity sdk 1.0.9 and above):
+This kind of initialization makes purchases reporting to **Game of Whales** automatic. If you would like to report purchases to GOW by yourself, you may use the initialization method without passing any parameters (this option available on unity SDK 1.0.9 and up):
 
 ```C#
 public static void Init()
@@ -56,7 +56,7 @@ PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
 
 >After the unity package import you can find code examples in the following folder: **Plugins** >> **GameOfWhales** >> **Examples**.  
 
-Run your game. The information about it began to be collected and displayed on the [[dashboard|http://gameofwhales.com/#/documentation/dashboard]]. In a few days you will get data for analyzing.
+Run your game. The information about it began to be collected and displayed on the [[dashboard|http://gameofwhales.com/#/documentation/dashboard]]. In a few days, you will get data for analyzing.
 
 ***
 
