@@ -11,14 +11,14 @@ public static void SubscribeToNotifications() {
 }
 ```
 
-If a player hasn’t yet approved to receive push notifications from your app, players on iOS will still be seeing an alert with a chance to subscribe. Once the player acts on it, this alert won’t be shown again until this player resets his/her device to the factory settings or the app is deleted from the device for more than one day (per [Apple documentation](https://developer.apple.com/library/content/technotes/tn2265/_index.html#//apple_ref/doc/uid/DTS40010376-CH1-TNTAG42), chapter _Resetting the Push Notifications Permissions Alert on iOS_).
+If a player didn't approve receiving push notifications from your app, on iOS he/she still get an alert with the option to subscribe. Once the player reacts to the alert, it won’t be shown again until the player resets the device to the factory settings, or delete the app for more than one day (per [Apple documentation](https://developer.apple.com/library/content/technotes/tn2265/_index.html#//apple_ref/doc/uid/DTS40010376-CH1-TNTAG42), chapter _Resetting the Push Notifications Permissions Alert on iOS_)
 
 
 ## Notifications events
 
->It is available since unity sdk 1.0.7
+>It is available since unity SDK 1.0.7
 
-If you use push notifications you should subscribe to _GoW.NotificationsRecieved_ and _GoW.CurrentNotificationRecieved_ events. You will get notifications to process and after the finish of processing you should remove them.
+If you use push notifications, subscribe the _GoW.NotificationsRecieved_ and _GoW.CurrentNotificationRecieved_ events. You will get notifications of the process and after the processing has finished remove them.
 
 ```C#
 Gow.CurrentNotificationRecieved(GowNotification notification, 
