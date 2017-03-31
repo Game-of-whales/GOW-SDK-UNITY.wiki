@@ -2,7 +2,7 @@
 
 * In the Unity editor menu: go to **Assets >> Game of Whales >> Settings**.
 
-* Log in to your account for **Game of Whales**.
+* Log in by using your **Game of Whales** account.
 
     [[img/gowSettings_1.png]]
  
