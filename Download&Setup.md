@@ -7,14 +7,14 @@ Download the latest package version for Unity 5 or above from our server:
 The previous SDK versions available in our [repository](https://github.com/Game-of-whales/GOW-SDK-UNITY).
 
 ### Registration
-* Head over [here](http://gameofwhales.com/#/), have a short registration, [[register|http://gameofwhales.com/#/documentation/game]] your game and set it's parameters.
+* Visit our [website](http://gameofwhales.com/#/), create an account, [[register|http://gameofwhales.com/#/documentation/game]] your game and set its parameters.
 
 [[img/newGame.png]]
 
 | Field | Description | How to get |
 | ----- |---- | --- |
 | Game Key | Your game's security key | It's generated automatically when you add your game to **Game of Whales**.|
-| Special Offer Payload Key | It is used for the [[verification|Special offer verification]] of purchases that are done through special offers which are registered in **Game of Whales** | It's generated automatically when you add your game to **Game of Whales**. |
+| Special Offer Payload Key | Used for the [[verification|Special offer verification]] of purchases that made through special offers which were registered in **Game of Whales**.| It's generated automatically when you add your game to **Game of Whales**. |
 | Firebase Sender ID | _Sender ID_ in [Firebase console](https://console.firebase.google.com/) | Create a Firebase project in the [Firebase console](https://console.firebase.google.com/). <br>Add your app to that project (add different apps for _Android_ and _iOS_). <br>Open your app's settings and go to the _CLOUD MESSAGING_ tab. <br>Copy _Sender ID_ and paste it into the appropriate field on the [Game Settings](http://gameofwhales.com/#/documentation/game) page.|
 | Firebase Server Key | _Server Key_ in [Firebase console](https://console.firebase.google.com/) | Create a Firebase project in the [Firebase console](https://console.firebase.google.com/). <br>Add your app to that project (add different apps for _Android_ and _iOS_). <br> Open your app's settings and go to the _CLOUD MESSAGING_ tab. <br>Copy _Server Key_ and paste it into the appropriate field on the [Game Settings](http://gameofwhales.com/#/documentation/game) page.|
 | Android Public License Key | _License Key_ in [Google Play Developer Console](https://play.google.com) | Add your game to the [Google Play Developer Console](https://play.google.com). <br> Copy YOUR LICENCE KEY FOR THIS APPLICATION and paste it into the appropriate field on the [Game Settings](http://gameofwhales.com/#/documentation/game) page. |
