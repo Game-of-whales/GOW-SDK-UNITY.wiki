@@ -23,7 +23,7 @@ The previous SDK versions available in our [repository](https://github.com/Game-
 | iOS Bundle Identifier | Bundle Identifier in **iOS Developer Center**|Sign in to the **iOS Developer Center**. Click on the _Certificates, Identifiers, and Profiles_. Choose _Identifiers_ from _iOS Apps_ list. Click on the _App IDs_ tab, select your game and copy _iOS Bundle Identifier_. Paste it into the appropriate field on [Game Settings](http://gameofwhales.com/#/documentation/game) page. |
 
 
-* The SDK uses In-App Purchasing service, so, you should [[enable|How to enable the In-App Purchasing service]] the _In-App Purchasing service_ in Unity Editor.
+* [[Enable|How to enable the In-App Purchasing service]] the In-App Purchasing service in the Unity Editor, to let the SDK use _In-App Purchasing service_.
 
 * Register your project in the [_Firebase console_](https://console.firebase.google.com) (the SDK uses [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging/) to send push notifications to the users). It's necessary for correct work of push notifications.
 
