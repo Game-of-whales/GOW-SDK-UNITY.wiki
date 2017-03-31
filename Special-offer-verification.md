@@ -1,5 +1,5 @@
-When you [[add|http://gameofwhales.com/#/documentation/game]] your game to **Game of Whales**, _Special Offer Payload Key_ for it is automatically created.
-You can use this key for the verification of purchases that are done through special offers which are registered in **Game of Whales**.
+When you [[add|http://gameofwhales.com/#/documentation/game]] your game to Game of Whales, a _Special Offer Payload Key_ is automatically created. 
+You can use this key for the verification of purchases that made through special offers in**Game of Whales**.
 
 If a special offer purchase is successful, the SDK sends encrypted information about a discount using the following property: _PurchaseCompletedEventArgs.soPayload_ of the _PurchaseCompleted_ event. You can decrypt this information and compare the pair “Original SKU - Discount SKU” from a special offer with SKUs from the receipt. 
 
