@@ -4,13 +4,13 @@ On the previous steps, we added the SDK to a project and made a connection to ga
 
 SDK implemented as a middleware and working on UnityPurchasing system. In order to start working with the **Game of Whales** you should initialize it. To do so, call the following method of class _GameOfWhales.Gow_:
 
-If you already have purchasing system, you can use the following method. The method gets your configurationBuilder and your IStoreListener implementation. Method asking gameofwhales.com for an additional special offer. Next, the method does UnityPurchasing initialization. So, no need to do call UnityPurchasing.Initialize(), our SDK will make it automatically:
+If you already have a purchasing system, you can use the following method. A method gets your configurationBuilder and  IStoreListener implementation. The Method asking gameofwhales.com for an additional special offer. Next, the method does the UnityPurchasing initialization, so no need to call the UnityPurchasing.Initialize(), our SDK will do it.
+
 ```C#
 public static void Init(ConfigurationBuilder configurationBuilder, 
                               IStoreListener customStoreListener=null)
 ```
-
-If you don't have purchasing system yet, other, more simple initialization method may interest you. The method implements simple initialization by product list. You can control your purchases via optional IStoreListener implementation:
+If you don't have a purchasing system yet, the other and more simple initialization method might interest you. The method implements simple initialization by a product list, so you can control your purchases via optional IStoreListener implementation:
 
 ```C#
 public static void Init(string[] productIds=null, 
