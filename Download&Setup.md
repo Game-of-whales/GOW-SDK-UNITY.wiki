@@ -1,3 +1,5 @@
+> This article is actual for unity SDK 1.0.13 or above. To get documentation about previous versions go [[here|_Download&Setup]]. 
+
 ### Download
 
 Download the latest package version for Unity 5 or above from our server: 
@@ -11,7 +13,7 @@ The previous SDK versions available in our [repository](https://github.com/Game-
 
 [[img/newGame.png]]
 
-* SDK use _In-App Purchasing service_. So [[enable|How to enable the In-App Purchasing service]] the _In-App Purchasing service_ in the Unity Editor.
+* SDK use _In-App Purchasing service_. So it's necessary to [[enable|How to enable the In-App Purchasing service]] the _In-App Purchasing service_ in the Unity Editor.
 
 
 ### Import the SDK Unity package
