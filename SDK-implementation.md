@@ -1,5 +1,3 @@
-> This article is actual for unity SDK 1.0.13 or above. To get documentation about previous versions go [[here|_Download&Setup]]. 
-
 On the previous steps, we added the SDK to a project and made a connection to _gameofwhales.com_. Now we are ready to implement the SDK. Do the following steps for this: 
 
 # Initialization
