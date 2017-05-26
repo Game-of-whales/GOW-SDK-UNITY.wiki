@@ -27,4 +27,4 @@ The previous SDK versions available in our [repository](https://github.com/Game-
 [[img/_menuItems.png]]
 
 
-[[NEXT &rarr;|_Settings]]
+[[NEXT &rarr;|Settings]]
