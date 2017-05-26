@@ -78,7 +78,7 @@ void OnEnable()
 ```
 
 ## Notifications
-You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/#/documentation/push) from **Game of Whales** in your games.
+You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/#/documentation/push) from **Game of Whales** in your app.
 
 ### Step 4
 
