@@ -1,4 +1,6 @@
->This option available for unity SDK 1.0.6 and up.
+> This article is actual for unity SDK 1.0.12 or less. To get documentation about next versions go [[here|Download&Setup]]. 
+
+>_Autosubscribe to the notifications_ option available for unity SDK 1.0.6 and up.
  
 There is an _Autosubscribe to the notifications_ checkbox in the [[Game of Whales settings|Settings]]. When this checkbox is active, your app will be automatically subscribed to push notifications. 
 
