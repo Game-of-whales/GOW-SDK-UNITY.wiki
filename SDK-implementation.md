@@ -1,3 +1,5 @@
+> This article is actual for unity SDK 1.0.13 or above. To get documentation about previous versions go [[here|_Download&Setup]]. 
+
 On the previous steps, we added the SDK to a project and made a connection to _gameofwhales.com_. Now we are ready to implement the SDK. Do the following steps for this: 
 
 # Initialization
@@ -33,7 +35,7 @@ PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
 If you want to use **Game of Whales** for purchases validation, subscribe to the following events:
 
 ```java
-void OnEnable()
+  void OnEnable()
   {
       //subscribe to purchase events
       Gow.PurchaseCompleted += GowOnPurchaseCompleted;
@@ -63,7 +65,7 @@ If you use [special offers](http://www.gameofwhales.com/#/documentation/so), you
 You also need to subscribe to the following events:
 
 ```java
-void OnEnable()
+  void OnEnable()
   {
       //subscribe to special offer events
       Gow.ReplacementAppeared += GowOnReplacementAppeared;
@@ -106,24 +108,6 @@ Add a receiver to send  information about notifications to your manifest and spe
 ```
 
 ### Step 7
-
-Subscribe to the following GoW events:
-
-```java
-void OnEnable()
-  {
-      //subscribe to notification events
-      Gow.NotificationRecieved += GowOnNotificationRecieved;
-  }
-
-  void OnDisable()
-  {
-      //unsubscribe to notification events
-      Gow.NotificationRecieved -= GowOnNotificationRecieved;
-  }
-```
-
-### Step 8
 Register your token at SDK when you are getting it.
 
 ```java
