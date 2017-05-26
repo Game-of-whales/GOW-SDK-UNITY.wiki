@@ -120,4 +120,4 @@ public void OnTokenReceived(object sender,
 > If you use **Unity Cloud Build** for iOS project building you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
 
 
-> After the unity package import you can find code examples in the following folder: Plugins >> GameOfWhales >> Examples.
+> After the unity package import you can find code examples in the following folder: Plugins >> GameOfWhales >> Examples. In order to check operation with notifications, you can undo comments for the corresponding rows in _FirebaseExample.cs_ file.
