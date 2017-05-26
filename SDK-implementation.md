@@ -9,7 +9,7 @@ using GameOfWhales;
 //...
 
 void IStoreListener.OnInitialized(IStoreController controller,
-                                 IExtensionProvider extensions)
+        IExtensionProvider extensions)
 {
   //..
   //init SDK
@@ -85,7 +85,10 @@ You need to do this chapter steps only if you want to receive [push notification
 
 Register your project in the [Firebase console](http://www.gameofwhales.com/#/documentation/game_fb).
 
-### Step 5 (for Android only)
+### Step 5
+Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
+
+### Step 6 (for Android only)
 Add a receiver to send  information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/#/documentation/game_android) instead APP_BUNDLE.
 
 ```java
@@ -102,7 +105,7 @@ Add a receiver to send  information about notifications to your manifest and spe
      </application>
 ```
 
-### Step 6
+### Step 7
 
 Subscribe to the following GoW events:
 
@@ -120,17 +123,19 @@ void OnEnable()
   }
 ```
 
-### Step 7
+### Step 8
 Register your token at SDK when you are getting it.
 
 ```java
 public void OnTokenReceived(object sender,
-                            Firebase.Messaging.TokenReceivedEventArgs token) {
+              Firebase.Messaging.TokenReceivedEventArgs token) {
         Debug.Log("Received Registration Token: " + token.Token);
         //register your token at SDK
         Gow.RegisterToken(token.Token);
         }
 ```
+
+> If you use **Unity Cloud Build** for iOS project building you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
 
 
 > After the unity package import you can find code examples in the following folder: Plugins >> GameOfWhales >> Examples.
