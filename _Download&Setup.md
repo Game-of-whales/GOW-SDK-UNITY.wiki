@@ -1,6 +1,8 @@
+> This article is actual for unity SDK 1.0.12 or less. To get documentation about next versions go [[here|Download&Setup]].  
+
 ### Download
 
-Download the latest package version for Unity 5 or above from our server: 
+Download the version 1.0.12 of package for Unity 5 or above from our server: 
 
 [[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-UNITY/raw/master/Unity%205/gow_sdk_1_0_12.unitypackage)
 
