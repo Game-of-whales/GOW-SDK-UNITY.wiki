@@ -1,3 +1,5 @@
+> This article is actual for unity SDK 1.0.12 or less. To get documentation about next versions go [[here|Download&Setup]]. 
+
 When you [[add|http://gameofwhales.com/#/documentation/game]] your game to Game of Whales, a _Special Offer Payload Key_ is automatically created. 
 You can use this key for the verification of purchases that made through special offers in**Game of Whales**.
 
