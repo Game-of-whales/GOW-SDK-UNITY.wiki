@@ -1,5 +1,3 @@
-> This article is actual for unity SDK 1.0.13 or above. To get documentation about previous versions go [[here|_Download&Setup]]. 
-
 ### Settings
 
 * In the Unity editor menu: go to **Window >> Game of Whales**.
