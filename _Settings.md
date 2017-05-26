@@ -18,8 +18,6 @@
 
     [[img/_GowSettings4.png]]
  
-    You can also fill out some of the settings manually.
-
 * In addition, check the option _Enable logging_ if you need.
 
 
