@@ -1,5 +1,6 @@
 On the previous steps, we added the SDK to a project and made a connection to _gameofwhales.com_. Now we are ready to implement the SDK. Do the following steps for this: 
 
+# Initialization
 ### Step 1
 Init SDK when you init _IStoreListener_.
 
@@ -15,17 +16,7 @@ void IStoreListener.OnInitialized(IStoreController controller, IExtensionProvide
 }
 ```
 
-### Step 5
-
-If you use [special offers](http://www.gameofwhales.com/#/documentation/so), you can use the following code to check special offers existence:    
-
-```java
-  var product = _store.products.WithID(productId);
-  //try to find replacement for regular product
-  var replacement = Gow.GetReplacement(product);
-```
-
-### Step 6
+### Step 2
 
 To send information about purchases to **Game of Whales**, add ```Gow.ProcessPurchase``` call  when you make a purchase.
 
@@ -38,9 +29,7 @@ PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
   }
 ```
 
-### Step 2
-
-Subscribe to the following GoW events:
+Вы можете использовать GOW для валидации покупок для этого добавьте следующие строчки
 
 ```java
 void OnEnable()
@@ -48,13 +37,6 @@ void OnEnable()
       //subscribe to purchase events
       Gow.PurchaseCompleted += GowOnPurchaseCompleted;
       Gow.PurchaseChecked += GowOnPurchaseChecked;
-
-      //subscribe to special offer events
-      Gow.ReplacementAppeared += GowOnReplacementAppeared;
-      Gow.ReplacementDisappeared += GowOnReplacementDisappeared;
-
-      //subscribe to notification events
-      Gow.NotificationRecieved += GowOnNotificationRecieved;
   }
 
   void OnDisable()
@@ -62,20 +44,43 @@ void OnEnable()
       //unsubscribe to purchase events
       Gow.PurchaseCompleted -= GowOnPurchaseCompleted;
       Gow.PurchaseChecked -= GowOnPurchaseChecked;
-      
+  }
+```
+
+
+## Special Offers
+### Step 3
+
+If you use [special offers](http://www.gameofwhales.com/#/documentation/so), you can use the following code to check special offers existence:    
+
+```java
+  var product = _store.products.WithID(productId);
+  //try to find replacement for regular product
+  var replacement = Gow.GetReplacement(product);
+```
+
+И подписатся на события
+
+```java
+void OnEnable()
+  {
+      //subscribe to special offer events
+      Gow.ReplacementAppeared += GowOnReplacementAppeared;
+      Gow.ReplacementDisappeared += GowOnReplacementDisappeared;
+  }
+
+  void OnDisable()
+  {
       //unsubscribe to special offer events
       Gow.ReplacementAppeared -= GowOnReplacementAppeared;
       Gow.ReplacementDisappeared -= GowOnReplacementDisappeared;
-
-      //unsubscribe to notification events
-      Gow.NotificationRecieved -= GowOnNotificationRecieved;
-
   }
 ```
 
 ## Notifications
 
-### Step 3 (for Android only)
+
+### Step 4 (for Android only)
 Add a receiver to send  information about notifications to your manifest and specify your APP_BUNDLE.
 
 ```java
@@ -92,9 +97,25 @@ Add a receiver to send  information about notifications to your manifest and spe
      </application>
 ```
 
-
-
 ### Step 4
+
+Subscribe to the following GoW events:
+
+```java
+void OnEnable()
+  {
+      //subscribe to notification events
+      Gow.NotificationRecieved += GowOnNotificationRecieved;
+  }
+
+  void OnDisable()
+  {
+      //unsubscribe to notification events
+      Gow.NotificationRecieved -= GowOnNotificationRecieved;
+  }
+```
+
+### Step 5
 Register your token at SDK when you are getting it.
 
 ```java
