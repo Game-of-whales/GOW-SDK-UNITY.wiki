@@ -1,3 +1,5 @@
+> This article is actual for unity SDK 1.0.12 or less. To get documentation about next versions go [[here|Download&Setup]]. 
+
 ### SpecialOffers.Definition class
 Special product definition
 
