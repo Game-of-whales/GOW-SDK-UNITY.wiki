@@ -1,0 +1,97 @@
+On the previous steps, we added the SDK to a project and made a connection to _gameofwhales.com_. Now we are ready to implement the SDK. Do the following steps for this: 
+
+### Step 1
+Init SDK when you init _IStoreListener_.
+
+```java
+using GameOfWhales;
+//...
+
+void IStoreListener.OnInitialized(IStoreController controller, IExtensionProvider extensions)
+{
+  //..
+  //init SDK
+  Gow.InitStoreListener(controller, extensions); 
+}
+```
+### Step 2 (for Android only)
+Add a receiver to send  information about notifications to your manifest and specify your APP_BUNDLE.
+
+```java
+    <receiver
+        android:name="com.gameofwhales.plugin.GOWBroadcastReceiver"
+        android:permission="com.google.android.c2dm.permission.SEND">
+        <intent-filter>
+            <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+            <category android:name="APP_BUNDLE"/>
+        </intent-filter>
+     </receiver>
+     
+     ...
+     </application>
+```
+
+### Step 3
+
+Subscribe to the following GoW events:
+
+```java
+void OnEnable()
+  {
+      //subscribe to events
+      Gow.PurchaseCompleted += GowOnPurchaseCompleted;
+      Gow.NotificationRecieved += GowOnNotificationRecieved;
+      Gow.PurchaseChecked += GowOnPurchaseChecked;
+
+      //subscribe to special offer events
+      Gow.ReplacementAppeared += GowOnReplacementAppeared;
+      Gow.ReplacementDisappeared += GowOnReplacementDisappeared;
+  }
+
+  void OnDisable()
+  {
+      //unsubscribe to events
+      Gow.PurchaseCompleted -= GowOnPurchaseCompleted;
+      Gow.NotificationRecieved -= GowOnNotificationRecieved;
+      Gow.PurchaseChecked -= GowOnPurchaseChecked;
+      
+      //unsubscribe to special offer events
+      Gow.ReplacementAppeared -= GowOnReplacementAppeared;
+      Gow.ReplacementDisappeared -= GowOnReplacementDisappeared;
+  }
+```
+
+### Step 4
+Register your token at SDK when you are getting it.
+
+```java
+public void OnTokenReceived(object sender, Firebase.Messaging.TokenReceivedEventArgs token) {
+        Debug.Log("Received Registration Token: " + token.Token);
+        //register your token at SDK
+        Gow.RegisterToken(token.Token);
+        }
+```
+
+### Step 5
+
+If you use special offers, you can use the following code to check special offers existence:    
+
+```java
+  var product = _store.products.WithID(productId);
+  //try to find replacement for regular product
+  var replacement = Gow.GetReplacement(product);
+```
+
+### Step 6
+
+To send information about purchases to **Game of Whales**, add ```Gow.ProcessPurchase``` call  when you make a purchase.
+
+```java
+PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
+  {
+      //send information about purchase to GOW
+      Gow.ProcessPurchase(e);
+      return PurchaseProcessingResult.Complete;
+  }
+```
+> You can find an example of using SDK ...
