@@ -14,63 +14,6 @@ void IStoreListener.OnInitialized(IStoreController controller, IExtensionProvide
   Gow.InitStoreListener(controller, extensions); 
 }
 ```
-### Step 2 (for Android only)
-Add a receiver to send  information about notifications to your manifest and specify your APP_BUNDLE.
-
-```java
-    <receiver
-        android:name="com.gameofwhales.plugin.GOWBroadcastReceiver"
-        android:permission="com.google.android.c2dm.permission.SEND">
-        <intent-filter>
-            <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-            <category android:name="APP_BUNDLE"/>
-        </intent-filter>
-     </receiver>
-     
-     ...
-     </application>
-```
-
-### Step 3
-
-Subscribe to the following GoW events:
-
-```java
-void OnEnable()
-  {
-      //subscribe to events
-      Gow.PurchaseCompleted += GowOnPurchaseCompleted;
-      Gow.NotificationRecieved += GowOnNotificationRecieved;
-      Gow.PurchaseChecked += GowOnPurchaseChecked;
-
-      //subscribe to special offer events
-      Gow.ReplacementAppeared += GowOnReplacementAppeared;
-      Gow.ReplacementDisappeared += GowOnReplacementDisappeared;
-  }
-
-  void OnDisable()
-  {
-      //unsubscribe to events
-      Gow.PurchaseCompleted -= GowOnPurchaseCompleted;
-      Gow.NotificationRecieved -= GowOnNotificationRecieved;
-      Gow.PurchaseChecked -= GowOnPurchaseChecked;
-      
-      //unsubscribe to special offer events
-      Gow.ReplacementAppeared -= GowOnReplacementAppeared;
-      Gow.ReplacementDisappeared -= GowOnReplacementDisappeared;
-  }
-```
-
-### Step 4
-Register your token at SDK when you are getting it.
-
-```java
-public void OnTokenReceived(object sender, Firebase.Messaging.TokenReceivedEventArgs token) {
-        Debug.Log("Received Registration Token: " + token.Token);
-        //register your token at SDK
-        Gow.RegisterToken(token.Token);
-        }
-```
 
 ### Step 5
 
@@ -94,4 +37,73 @@ PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
       return PurchaseProcessingResult.Complete;
   }
 ```
+
+### Step 2
+
+Subscribe to the following GoW events:
+
+```java
+void OnEnable()
+  {
+      //subscribe to purchase events
+      Gow.PurchaseCompleted += GowOnPurchaseCompleted;
+      Gow.PurchaseChecked += GowOnPurchaseChecked;
+
+      //subscribe to special offer events
+      Gow.ReplacementAppeared += GowOnReplacementAppeared;
+      Gow.ReplacementDisappeared += GowOnReplacementDisappeared;
+
+      //subscribe to notification events
+      Gow.NotificationRecieved += GowOnNotificationRecieved;
+  }
+
+  void OnDisable()
+  {
+      //unsubscribe to purchase events
+      Gow.PurchaseCompleted -= GowOnPurchaseCompleted;
+      Gow.PurchaseChecked -= GowOnPurchaseChecked;
+      
+      //unsubscribe to special offer events
+      Gow.ReplacementAppeared -= GowOnReplacementAppeared;
+      Gow.ReplacementDisappeared -= GowOnReplacementDisappeared;
+
+      //unsubscribe to notification events
+      Gow.NotificationRecieved -= GowOnNotificationRecieved;
+
+  }
+```
+
+## Notifications
+
+### Step 3 (for Android only)
+Add a receiver to send  information about notifications to your manifest and specify your APP_BUNDLE.
+
+```java
+    <receiver
+        android:name="com.gameofwhales.plugin.GOWBroadcastReceiver"
+        android:permission="com.google.android.c2dm.permission.SEND">
+        <intent-filter>
+            <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+            <category android:name="APP_BUNDLE"/>
+        </intent-filter>
+     </receiver>
+     
+     ...
+     </application>
+```
+
+
+
+### Step 4
+Register your token at SDK when you are getting it.
+
+```java
+public void OnTokenReceived(object sender, Firebase.Messaging.TokenReceivedEventArgs token) {
+        Debug.Log("Received Registration Token: " + token.Token);
+        //register your token at SDK
+        Gow.RegisterToken(token.Token);
+        }
+```
+
+
 > You can find an example of using SDK ...
