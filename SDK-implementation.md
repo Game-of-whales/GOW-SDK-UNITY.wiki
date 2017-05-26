@@ -78,9 +78,13 @@ void OnEnable()
 ```
 
 ## Notifications
+You need to do this chapter steps only if you want to receive push notifications from **Game of Whales** in your games.
 
+### Step 4
 
-### Step 4 (for Android only)
+Register your project in the [Firebase console](http://www.gameofwhales.com/#/documentation/game_fb).
+
+### Step 5 (for Android only)
 Add a receiver to send  information about notifications to your manifest and specify your APP_BUNDLE.
 
 ```java
@@ -97,7 +101,7 @@ Add a receiver to send  information about notifications to your manifest and spe
      </application>
 ```
 
-### Step 5
+### Step 6
 
 Subscribe to the following GoW events:
 
@@ -115,7 +119,7 @@ void OnEnable()
   }
 ```
 
-### Step 6
+### Step 7
 Register your token at SDK when you are getting it.
 
 ```java
