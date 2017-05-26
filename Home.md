@@ -2,5 +2,5 @@
 
 This wiki includes the documentation for Game of Whales Unity SDK. You can find information about the another SDK in the [[Game of Whales' documentation|http://gameofwhales.com/#/documentation/setup]].
 
-* [[Documentation for Unity SDK 1.0.13 or above|_Download&Setup]]
-* [[Documentation for Unity SDK 1.0.12 or less|Download&Setup]]
+* [[Documentation for Unity SDK 1.0.13 or above|Download&Setup]]
+* [[Documentation for Unity SDK 1.0.12 or less|_Download&Setup]]
