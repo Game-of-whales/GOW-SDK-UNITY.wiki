@@ -78,7 +78,7 @@ void OnEnable()
 ```
 
 ## Notifications
-You need to do this chapter steps only if you want to receive push notifications from **Game of Whales** in your games.
+You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/#/documentation/push) from **Game of Whales** in your games.
 
 ### Step 4
 
@@ -131,4 +131,4 @@ public void OnTokenReceived(object sender, Firebase.Messaging.TokenReceivedEvent
 ```
 
 
-> You can find an example of using SDK ...
+> After the unity package import you can find code examples in the following folder: Plugins >> GameOfWhales >> Examples.
