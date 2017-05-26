@@ -4,19 +4,19 @@
 
 * Log in by using your **Game of Whales** account.
 
-    [[img/_gowSettings1.png]]
+    [[img/_GowSettings1.png]]
  
 * Choose your studio and click **Select**.
 
-    [[img/_gowSettings2.png]]
+    [[img/_GowSettings2.png]]
 
 * Choose your game and click **Select**.
 
-    [[img/_gowSettings3.png]]
+    [[img/_GowSettings3.png]]
 
 * All necessary data about your game will retrieve automatically.
 
-    [[img/_gowSettings4.png]]
+    [[img/_GowSettings4.png]]
  
     You can also fill out some of the settings manually.
 
