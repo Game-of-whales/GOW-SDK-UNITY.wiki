@@ -11,7 +11,7 @@ The previous SDK versions available in our [repository](https://github.com/Game-
 
 [[img/newGame.png]]
 
-* [[Enable|How to enable the In-App Purchasing service]] the In-App Purchasing service in the Unity Editor, to let the SDK use _In-App Purchasing service_.
+* SDK use _In-App Purchasing service_. So [[enable|How to enable the In-App Purchasing service]] the In-App Purchasing service in the Unity Editor.
 
 
 ### Import the SDK Unity package
