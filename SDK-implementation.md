@@ -8,7 +8,8 @@ Init SDK when you init _IStoreListener_.
 using GameOfWhales;
 //...
 
-void IStoreListener.OnInitialized(IStoreController controller, IExtensionProvider extensions)
+void IStoreListener.OnInitialized(IStoreController controller,
+                                 IExtensionProvider extensions)
 {
   //..
   //init SDK
@@ -123,7 +124,8 @@ void OnEnable()
 Register your token at SDK when you are getting it.
 
 ```java
-public void OnTokenReceived(object sender, Firebase.Messaging.TokenReceivedEventArgs token) {
+public void OnTokenReceived(object sender,
+                            Firebase.Messaging.TokenReceivedEventArgs token) {
         Debug.Log("Received Registration Token: " + token.Token);
         //register your token at SDK
         Gow.RegisterToken(token.Token);
