@@ -86,7 +86,7 @@ You need to do this chapter steps only if you want to receive [push notification
 Register your project in the [Firebase console](http://www.gameofwhales.com/#/documentation/game_fb).
 
 ### Step 5 (for Android only)
-Add a receiver to send  information about notifications to your manifest and specify your APP_BUNDLE.
+Add a receiver to send  information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/#/documentation/game_android) instead APP_BUNDLE.
 
 ```java
     <receiver
