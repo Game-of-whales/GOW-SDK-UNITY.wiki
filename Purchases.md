@@ -1,3 +1,5 @@
+> This article is actual for unity SDK 1.0.12 or less. To get documentation about next versions go [[here|Download&Setup]]. 
+
 ### Tracking purchases 
 
 You can submit information about your game purchases to the **Game of Whales**. For this call the following method when you make a purchase:
