@@ -29,7 +29,7 @@ PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
   }
 ```
 
-Вы можете использовать GOW для валидации покупок для этого добавьте следующие строчки
+If you want to use **Game of Whales** for purchases validation, subscribe to the following events:
 
 ```java
 void OnEnable()
@@ -59,7 +59,7 @@ If you use [special offers](http://www.gameofwhales.com/#/documentation/so), you
   var replacement = Gow.GetReplacement(product);
 ```
 
-И подписатся на события
+You also need to subscribe to the following events:
 
 ```java
 void OnEnable()
@@ -97,7 +97,7 @@ Add a receiver to send  information about notifications to your manifest and spe
      </application>
 ```
 
-### Step 4
+### Step 5
 
 Subscribe to the following GoW events:
 
@@ -115,7 +115,7 @@ void OnEnable()
   }
 ```
 
-### Step 5
+### Step 6
 Register your token at SDK when you are getting it.
 
 ```java
