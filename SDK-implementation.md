@@ -74,7 +74,7 @@ public void OnTokenReceived(object sender, Firebase.Messaging.TokenReceivedEvent
 
 ### Step 5
 
-If you use special offers, you can use the following code to check special offers existence:    
+If you use [special offers](http://www.gameofwhales.com/#/documentation/so), you can use the following code to check special offers existence:    
 
 ```java
   var product = _store.products.WithID(productId);
