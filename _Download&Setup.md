@@ -43,4 +43,4 @@ The previous SDK versions available in our [repository](https://github.com/Game-
 
 > If you build your game for _iOS_, you need to get _GoogleService-Info.plist_ file from the [_Firebase console_](https://console.firebase.google.com) and add it into the folder: **Editor** >> **GameOfWhales** and replace the existing file.  
 
-[[NEXT &rarr;|Settings]]
+[[NEXT &rarr;|_Settings]]
