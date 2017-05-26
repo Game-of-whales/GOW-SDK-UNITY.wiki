@@ -1,3 +1,5 @@
+> This article is actual for unity SDK 1.0.12 or less. To get documentation about next versions go [[here|Download&Setup]]. 
+
 ### Initialization system
 
 On the previous steps, we added the SDK to a project and made a connection to gameofwhales.com. Now we are ready to init the SDK in code.
