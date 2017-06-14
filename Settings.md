@@ -22,7 +22,7 @@
 
 > If you don't want to log in to *Game of Whales* in _Unity_, you can enter [game key](http://www.gameofwhales.com/#/documentation/game) manually by using _Custom_ tab of _Settings_ form.    
 
-    [[img/_GowSettings5.png]]
+ [[img/_GowSettings5.png]]
 
 Now we are ready to make minor changes in the project code. Read next chapter to learn how to implement GOW's SDK.
 ***
