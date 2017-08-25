@@ -2,122 +2,183 @@ On the previous steps, we added the SDK to a project and made a connection to _g
 
 # Initialization
 ### Step 1
-Init SDK when you init _IStoreListener_.
 
-```java
-using GameOfWhales;
-//...
+Init _SDK_ when you start your app.
 
-void IStoreListener.OnInitialized(IStoreController controller,
-        IExtensionProvider extensions)
-{
-  //..
-  //init SDK
-  Gow.InitStoreListener(controller, extensions); 
-}
+```cs
+    GameOfWhales.Init();
 ```
 
-### Step 2
 
-To send information about purchases to **Game of Whales**, add ```Gow.ProcessPurchase``` call  when you make a purchase.
+# Special Offers
 
-```java
+You need to do this chapter steps only if you want to use [special offers](http://www.gameofwhales.com/documentation/special-offers) from **Game of Whales** in your app.
+
+### Step 2  
+
+In order to receive the information regarding special offers' availability subscribe to the following events: 
+
+```cs
+        GameOfWhales.Instance.OnSpecialOfferAppeared += OnOfferAppeared;
+        GameOfWhales.Instance.OnSpecialOfferedDisappeared += OnOfferDisappeared;
+```
+
+
+In order to receive special offer call the following method:
+```cs
+    SpecialOffer offer = GameOfWhales.Instance.GetSpecialOffer(id);
+    if (offer != null)
+    { ....
+```
+
+
+Special offer can influence a product's price(except in-app purchases):
+```cs
+if (offer.HasPriceFactor())
+  {
+    price *= offer.priceFactor;
+  }
+```
+
+Special offer can also influence count (count of coins, for example) which a player receive by purchase:
+```cs
+  if (offer.HasCountFactor())
+  {
+    coins *= offer.countFactor;
+  }
+```
+
+# Purchases
+### Step 3
+
+To send information about purchases to **Game of Whales**, add ```InAppPurchased``` call  when you make a purchase.
+
+```cs
 PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
   {
-      //send information about purchase to GOW
-      Gow.ProcessPurchase(e);
-      return PurchaseProcessingResult.Complete;
+      GameOfWhales.Instance.InAppPurchased(
+            e.purchasedProduct.definition.id,
+            (float)e.purchasedProduct.metadata.localizedPrice,
+            e.purchasedProduct.metadata.isoCurrencyCode,
+            e.purchasedProduct.transactionID,
+            e.purchasedProduct.receipt);
   }
 ```
 
 If you want to use **Game of Whales** for purchases validation, subscribe to the following events:
 
-```java
-  void OnEnable()
+```cs
+  void Start()
   {
-      //subscribe to purchase events
-      Gow.PurchaseCompleted += GowOnPurchaseCompleted;
-      Gow.PurchaseChecked += GowOnPurchaseChecked;
-  }
-
-  void OnDisable()
-  {
-      //unsubscribe to purchase events
-      Gow.PurchaseCompleted -= GowOnPurchaseCompleted;
-      Gow.PurchaseChecked -= GowOnPurchaseChecked;
+      GameOfWhales.Instance.OnPurchaseVerified += OnPurchaseVerified;
   }
 ```
 
-
-## Special Offers
-### Step 3
-
-If you use [special offers](http://www.gameofwhales.com/#/documentation/so), you can use the following code to check special offers existence:    
-
-```java
-  var product = _store.products.WithID(productId);
-  //try to find replacement for regular product
-  var replacement = Gow.GetReplacement(product);
-```
-
-You also need to subscribe to the following events:
-
-```java
-  void OnEnable()
-  {
-      //subscribe to special offer events
-      Gow.ReplacementAppeared += GowOnReplacementAppeared;
-      Gow.ReplacementDisappeared += GowOnReplacementDisappeared;
-  }
-
-  void OnDisable()
-  {
-      //unsubscribe to special offer events
-      Gow.ReplacementAppeared -= GowOnReplacementAppeared;
-      Gow.ReplacementDisappeared -= GowOnReplacementDisappeared;
-  }
-```
 
 ## Notifications
-You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/#/documentation/push) from **Game of Whales** in your app.
+You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/documentation/push-notifications) from **Game of Whales** in your app.
 
-### Step 4
+### Step 4 (for iOS only)
+Call ```RegisterForNotifications()``` method in any place of your app to an user can allow sending of notification.
 
-Register your project in the [Firebase console](http://www.gameofwhales.com/#/documentation/game_fb).
+```cs
+    GameOfWhales.Instance.RegisterForNotifications();
+```
 
-### Step 5
-Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
+### Notifications
+### Step 5 (for Android only)
+Add a receiver to send  information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead APP_BUNDLE.
 
-### Step 6 (for Android only)
-Add a receiver to send  information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/#/documentation/game_android) instead APP_BUNDLE.
-
-```java
-    <receiver
-        android:name="com.gameofwhales.plugin.GOWBroadcastReceiver"
+```cs
+     <receiver
+        android:name="com.gameofwhales.sdk.util.GOWBroadcastReceiver"
         android:permission="com.google.android.c2dm.permission.SEND">
-        <intent-filter>
-            <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-            <category android:name="APP_BUNDLE"/>
-        </intent-filter>
-     </receiver>
+            <intent-filter>
+               <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+               <category android:name="APP_BUNDLE"/>
+            </intent-filter>
+        </receiver>
      
      ...
      </application>
 ```
+### Step 6 Using Firebase
+Register your project in the [Firebase console](http://www.gameofwhales.com/documentation/firebase-settings).
+Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
 
 ### Step 7
 Register your token at SDK when you are getting it.
 
-```java
+```cs
 public void OnTokenReceived(object sender,
               Firebase.Messaging.TokenReceivedEventArgs token) {
         Debug.Log("Received Registration Token: " + token.Token);
         //register your token at SDK
-        Gow.RegisterToken(token.Token);
+         GameOfWhales.Instance.UpdateToken(token, GameOfWhales.PROVIDER_FCM);
         }
+```
+
+### Step 8 Google Cloud Messaging
+
+Open _GameOfWhalesSettings_ form (in the Unity editor menu: go to **Window >> Game of Whales**) and enter _Android Project ID_ which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
+
+> If you use **Unity Cloud Build** for iOS project building you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
+
+Check that the following libraries has been added to your Android project:
+
+```
+play-services-base-xxx.aar
+play-services-basement-xxx.aar
+play-services-gcm-xxx.aar
+play-services-identity-xxx.aar
+play-services-iid-xxx.aar
+play-services-tasks-xxx.aar
+support-v4-yyy.aar
 ```
 
 > If you use **Unity Cloud Build** for iOS project building you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
 
+# Profiles
+### Step 9
+```Profile``` method should be called if key parameters of your app or a player have changed.  
+
+For example:
+```cs
+GameOfWhales.Instance.Profile(new Dictionary<string, object> {
+	            {"coins", coins},
+	            {"class", userClass},
+	            {"gender", gender},
+	            {"location", location},
+	            {"level", level}
+	        });
+```
+
+# Converting
+### Step 10
+
+```Converting``` method should be called when you buy or get some in-game objects, coins, currency, etc.
+
+For example:
+
+Someone bought one _bike_1_ for _1000 coins_ and _50 gas_. You should call the following method for this purchase: 
+
+```cs
+GameOfWhales.Instance.Converting(new Dictionary<string, int> {
+            {"coins", -1000},
+            {"gas", -50},
+            {"bike_1", 1}
+        }, "shop");
+```
+You can also use the following methods:
+* ```Consume``` - to buy items for game currency. For example:
+```cs
+    GameOfWhales.Instance.Consume("coins", 1000, "gas", 50, "shop");
+```
+
+* ```Acquire``` - for in-app purchases. It's important to call ```acquire``` method after ```InAppPurchased```. For example: 
+
+```cs
+   GameOfWhales.Instance.Acquire("coins", 10000, sku, 1, "bank");
+```
 
 > After the unity package import you can find code examples in the following folder: Plugins >> GameOfWhales >> Examples. In order to check operation with notifications, you can undo comments for the corresponding rows in _FirebaseExample.cs_ file.
