@@ -2,15 +2,13 @@
 
 Download the latest package version for Unity 5.4 or above from our server: 
 
-[[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-UNITY/raw/master/Unity%205/gow_sdk_1_0_14.unitypackage)
+[[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-UNITY/raw/master/Unity%205/gow_sdk_1_0_15.unitypackage)
 
 The previous SDK versions available in our [repository](https://github.com/Game-of-whales/GOW-SDK-UNITY).
 
-> This documentation is actual for unity SDK 1.0.13 or above. To get documentation about previous versions go [[here|_Download&Setup]].
-
 
 ### Registration
-* Visit our [website](http://gameofwhales.com/#/), create an account and [[register|http://gameofwhales.com/#/documentation/game]] your game.
+* Visit our [website](http://gameofwhales.com/#/), create an account and [[register|http://gameofwhales.com/documentation/game]] your game.
 
 [[img/newGame.png]]
 
@@ -23,11 +21,18 @@ The previous SDK versions available in our [repository](https://github.com/Game-
 
 * Check all files and press **Import**
 
-[[img/_importPackage.png]]
-
-* Check Game of whales SDK menu items **Window >> Game of Whales**
-
-[[img/_menuItems.png]]
+ [[img/_importPackage.png]]
 
 
-[[NEXT &rarr;|Settings]]
+* In the Unity editor menu: go to **Window >> Game of Whales**. _GameOfWhalesSettings_ form will be opened.
+
+* Enter [game key](http://www.gameofwhales.com/documentation/game) to _Game ID_ field.  
+
+ [[img/_GowSettings1.png]]
+
+* Сheck the option _Debug Logging_ if you need.
+
+* Сheck the option _Enable notifications_ if you want to use push notifications (for iOS only).
+
+
+[[NEXT &rarr;|SDK implementation]]
