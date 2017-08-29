@@ -30,6 +30,8 @@ The previous SDK versions available in our [repository](https://github.com/Game-
 
  [[img/_GowSettings1.png]]
 
+* If you use _Google Cloud Messaging_, fill out _Android Project ID_ field: enter ID which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
+
 * Сheck the option _Debug Logging_ if you need.
 
 * Сheck the option _Enable notifications_ if you want to use push notifications (for iOS only).
