@@ -3,7 +3,7 @@ On the previous steps, we added the SDK to a project and made a connection to _g
 # Initialization
 ### Step 1
 
-Init _SDK_ when you start your app.
+Init the _GOW SDK_ when you start your app.
 
 ```cs
     GameOfWhales.Init();
@@ -79,7 +79,7 @@ If you want to use **Game of Whales** for purchases validation, subscribe to the
 You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/documentation/push-notifications) from **Game of Whales** in your app.
 
 ### Step 4 (for iOS only)
-Call ```RegisterForNotifications()``` method in any place of your app to an user can allow sending of notification.
+Call ```RegisterForNotifications()``` method in any place of your app where the user should approve receiving notifications.
 
 ```cs
     GameOfWhales.Instance.RegisterForNotifications();
@@ -107,7 +107,7 @@ Register your project in the [Firebase console](http://www.gameofwhales.com/docu
 Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
 
 ### Step 7
-Register your token at SDK when you are getting it.
+Register your firebase token in the SDK when you are getting it.
 
 ```cs
 public void OnTokenReceived(object sender,
@@ -122,7 +122,7 @@ public void OnTokenReceived(object sender,
 
 Open _GameOfWhalesSettings_ form (in the Unity editor menu: go to **Window >> Game of Whales**) and enter _Android Project ID_ which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
 
-Check that the following libraries has been added to your Android project:
+Check that the following libraries were added to your android project:
 
 ```
 play-services-base-xxx.aar
@@ -134,7 +134,7 @@ play-services-tasks-xxx.aar
 support-v4-yyy.aar
 ```
 
-> If you use **Unity Cloud Build** for iOS project building you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
+> If you are building your iOS project with unity cloud build, you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
 
 # Profiles
 ### Step 9
