@@ -85,7 +85,6 @@ Call ```RegisterForNotifications()``` method in any place of your app where the 
     GameOfWhales.Instance.RegisterForNotifications();
 ```
 
-### Notifications
 ### Step 5 (for Android only)
 Add a receiver to send  information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead APP_BUNDLE.
 
@@ -102,11 +101,25 @@ Add a receiver to send  information about notifications to your manifest and spe
      ...
      </application>
 ```
-### Step 6 Using Firebase
+
+### Step 6
+In order to send the information to **Game of Whales** regarding a player's reaction on a push notification (to increase push campaign's _Reacted_ field) of an already started app call the following method:
+
+```
+GameOfWhales.Instance.OnPushDelivered += OnPushDelivered;
+...
+private void OnPushDelivered(string camp, string title, string message)
+    {
+    	//Show the notification to a player and then call the following method
+        GameOfWhales.Instance.PushReacted(camp);
+    }
+```
+
+### Step 7 Using Firebase
 Register your project in the [Firebase console](http://www.gameofwhales.com/documentation/firebase-settings).
 Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
 
-### Step 7
+### Step 8
 Register your firebase token in the SDK when you are getting it.
 
 ```cs
@@ -118,7 +131,7 @@ public void OnTokenReceived(object sender,
         }
 ```
 
-### Step 8 Google Cloud Messaging
+### Step 9 Google Cloud Messaging
 
 Open _GameOfWhalesSettings_ form (in the Unity editor menu: go to **Window >> Game of Whales**) and enter _Android Project ID_ which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
 
@@ -137,7 +150,7 @@ support-v4-yyy.aar
 > If you are building your iOS project with unity cloud build, you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
 
 # Profiles
-### Step 9
+### Step 10
 ```Profile``` method should be called if key parameters of your app or a player have changed.  
 
 For example:
@@ -152,7 +165,7 @@ GameOfWhales.Instance.Profile(new Dictionary<string, object> {
 ```
 
 # Converting
-### Step 10
+### Step 11
 
 ```Converting``` method should be called when you buy or get some in-game objects, coins, currency, etc.
 
