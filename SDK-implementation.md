@@ -10,11 +10,38 @@ Init the _GOW SDK_ when you start your app.
 ```
 
 
+# Purchases
+### Step 2
+
+To send information about purchases to **Game of Whales**, add ```InAppPurchased``` call  when you make a purchase.
+
+```cs
+PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
+  {
+      GameOfWhales.Instance.InAppPurchased(
+            e.purchasedProduct.definition.id,
+            (float)e.purchasedProduct.metadata.localizedPrice,
+            e.purchasedProduct.metadata.isoCurrencyCode,
+            e.purchasedProduct.transactionID,
+            e.purchasedProduct.receipt);
+  }
+```
+
+If you want to use **Game of Whales** for purchases validation, subscribe to the following events:
+
+```cs
+  void Start()
+  {
+      GameOfWhales.Instance.OnPurchaseVerified += OnPurchaseVerified;
+  }
+```
+
+
 # Special Offers
 
 You need to do this chapter steps only if you want to use [special offers](http://www.gameofwhales.com/documentation/special-offers) from **Game of Whales** in your app.
 
-### Step 2  
+### Step 3  
 
 In order to receive the information regarding special offers' availability subscribe to the following events: 
 
@@ -45,32 +72,6 @@ Special offer can also influence count (count of coins, for example) which a pla
   if (offer.HasCountFactor())
   {
     coins *= offer.countFactor;
-  }
-```
-
-# Purchases
-### Step 3
-
-To send information about purchases to **Game of Whales**, add ```InAppPurchased``` call  when you make a purchase.
-
-```cs
-PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
-  {
-      GameOfWhales.Instance.InAppPurchased(
-            e.purchasedProduct.definition.id,
-            (float)e.purchasedProduct.metadata.localizedPrice,
-            e.purchasedProduct.metadata.isoCurrencyCode,
-            e.purchasedProduct.transactionID,
-            e.purchasedProduct.receipt);
-  }
-```
-
-If you want to use **Game of Whales** for purchases validation, subscribe to the following events:
-
-```cs
-  void Start()
-  {
-      GameOfWhales.Instance.OnPurchaseVerified += OnPurchaseVerified;
   }
 ```
 
