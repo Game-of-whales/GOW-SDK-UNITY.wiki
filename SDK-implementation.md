@@ -5,8 +5,22 @@ On the previous steps, we added the SDK to a project and made a connection to _g
 
 Init the _GOW SDK_ when you start your app.
 
+If you use _Unity In-App Purchasing service_ you can do the initialization like this:  
+
 ```cs
-    GameOfWhales.Init();
+    GameOfWhales.Init(GameOfWhales.GetCurrentStore());
+```
+
+In other cases you should specify the default store manually. For example:
+
+```cs
+   #if UNITY_IOS
+        string store = GameOfWhales.STORE_APPLEAPPSTORE;
+   #else
+        string store = GameOfWhales.STORE_GOOGLEPLAY;
+   #endif
+        
+        GameOfWhales.Init(store);
 ```
 
 
