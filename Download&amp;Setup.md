@@ -10,7 +10,6 @@ Download the latest package version for Unity 5.4 or above from our server:
 
 [[img/newGame.png]]
 
-* SDK use _In-App Purchasing service_. So it's necessary to [[enable|How to enable the In-App Purchasing service]] the _In-App Purchasing service_ in the Unity Editor.
 
 
 ### Import the SDK Unity package
