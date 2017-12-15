@@ -126,7 +126,7 @@ GameOfWhales.Instance.OnPushDelivered += OnPushDelivered;
 private void OnPushDelivired(SpecialOffer offer, string campID, string title, string message)
     {
     	//Show the notification to a player and then call the following method
-        GameOfWhales.Instance.PushReacted(camp);
+        GameOfWhales.Instance.PushReacted(campID);
     }
 ```
 
