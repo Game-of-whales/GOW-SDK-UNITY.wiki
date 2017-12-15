@@ -123,7 +123,7 @@ In order to send the information to **Game of Whales** regarding a player's reac
 ```
 GameOfWhales.Instance.OnPushDelivered += OnPushDelivered;
 ...
-private void OnPushDelivired(string campID, string title, string message)
+private void OnPushDelivired(SpecialOffer offer, string campID, string title, string message)
     {
     	//Show the notification to a player and then call the following method
         GameOfWhales.Instance.PushReacted(camp);
