@@ -164,8 +164,15 @@ support-v4-yyy.aar
 
 > If you are building your iOS project with unity cloud build, you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
 
-# Profiles
 ### Step 10
+In order to enable or disable push notifications, use the following method:
+
+```cs
+	GameOfWhales.Instance.SetPushNotificationsEnable(false);
+```
+
+# Profiles
+### Step 11
 ```Profile``` method should be called if key parameters of your app or a player have changed.  
 
 For example:
@@ -180,7 +187,7 @@ GameOfWhales.Instance.Profile(new Dictionary<string, object> {
 ```
 
 # Converting
-### Step 11
+### Step 12
 
 ```Converting``` method should be called when you buy or get some in-game objects, coins, currency, etc.
 
