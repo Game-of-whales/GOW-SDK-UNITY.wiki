@@ -66,6 +66,7 @@ In order to receive the information regarding special offers' availability subsc
         GameOfWhales.Instance.OnSpecialOfferAppeared += OnOfferAppeared;
         GameOfWhales.Instance.OnSpecialOfferedDisappeared += OnOfferDisappeared;
 ```
+You should decide what you want to do with the offer, if the appropriate event has happened. For example, once _OnOfferDisappeared_ event is received, you should remove all the graphical indications for the special offer from the game.
 
 
 In order to receive special offer call the following method:
