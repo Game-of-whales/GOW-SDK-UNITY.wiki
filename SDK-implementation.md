@@ -103,6 +103,8 @@ Enable the _Push Notifications_ option in the _Xcode_.
 
 <img src=http://www.gameofwhales.com/sites/default/files/documentation/iOS%20notification.png>
 
+> If you are building your iOS project with unity cloud build, you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
+
 ### Step 5 (for iOS only)
 Call ```RegisterForNotifications()``` method in any place of your app where the user should approve receiving notifications.
 
@@ -172,7 +174,6 @@ play-services-tasks-xxx.aar
 support-v4-yyy.aar
 ```
 
-> If you are building your iOS project with unity cloud build, you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
 
 ### Step 11
 In order to enable or disable push notifications, use the following method:
