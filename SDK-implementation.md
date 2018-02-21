@@ -140,11 +140,11 @@ private void OnPushDelivered(SpecialOffer offer, string campID, string title, st
     }
 ```
 
-### Step 8 Using Firebase
+### Step 8 (only if you use Firebase)
 Register your project in the [Firebase console](http://www.gameofwhales.com/documentation/firebase-settings).
 Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
 
-### Step 9
+### Step 9 (only if you use Firebase)
 Register your firebase token in the SDK when you are getting it.
 
 ```cs
@@ -156,7 +156,7 @@ public void OnTokenReceived(object sender,
         }
 ```
 
-### Step 10 Google Cloud Messaging
+### Step 10 (only if you use Google Cloud Messaging)
 
 Open _GameOfWhalesSettings_ form (in the Unity editor menu: go to **Window >> Game of Whales**) and enter _Android Project ID_ which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
 
