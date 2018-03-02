@@ -97,7 +97,39 @@ Special offer can also influence count (count of coins, for example) which a pla
 ## Notifications
 You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/documentation/push-notifications) from **Game of Whales** in your app.
 
-### Step 4 (for iOS only)
+### Step 4 (only if you use Firebase)
+Register your project in the [Firebase console](http://www.gameofwhales.com/documentation/firebase-settings).
+Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
+
+### Step 5 (only if you use Firebase)
+Register your firebase token in the SDK when you are getting it.
+
+```cs
+public void OnTokenReceived(object sender,
+              Firebase.Messaging.TokenReceivedEventArgs token) {
+        Debug.Log("Received Registration Token: " + token.Token);
+        //register your token at SDK
+         GameOfWhales.Instance.UpdateToken(token, GameOfWhales.PROVIDER_FCM);
+        }
+```
+
+### Step 6 (only if you use Google Cloud Messaging)
+
+Open _GameOfWhalesSettings_ form (in the Unity editor menu: go to **Window >> Game of Whales**) and enter _Android Project ID_ which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
+
+Check that the following libraries were added to your android project:
+
+```
+play-services-base-xxx.aar
+play-services-basement-xxx.aar
+play-services-gcm-xxx.aar
+play-services-identity-xxx.aar
+play-services-iid-xxx.aar
+play-services-tasks-xxx.aar
+support-v4-yyy.aar
+```
+
+### Step 7 (for iOS only)
 
 Enable the _Push Notifications_ option in the _Xcode_.
 
@@ -105,14 +137,14 @@ Enable the _Push Notifications_ option in the _Xcode_.
 
 > If you are building your iOS project with unity cloud build, you need to [enable _Remote Push Notification Capability_](https://forum.unity3d.com/threads/how-do-i-enable-remote-push-notification-capability-using-unity-cloud-build.457812/).
 
-### Step 5 (for iOS only)
+### Step 8 (for iOS only)
 Call ```RegisterForNotifications()``` method in any place of your app where the user should approve receiving notifications.
 
 ```cs
     GameOfWhales.Instance.RegisterForNotifications();
 ```
 
-### Step 6 (for Android only)
+### Step 9 (for Android only)
 Add a receiver to send  information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead _ANDROID_BUNDLE_IDENTIFIER_.
 
 ```cs
@@ -129,7 +161,7 @@ Add a receiver to send  information about notifications to your manifest and spe
      </application>
 ```
 
-### Step 7
+### Step 10
 In order to send the information to **Game of Whales** regarding a player's reaction on a push notification (to increase push campaign's _Reacted_ field) of an already started app call the following method:
 
 ```
@@ -141,39 +173,6 @@ private void OnPushDelivered(SpecialOffer offer, string campID, string title, st
         GameOfWhales.Instance.PushReacted(campID);
     }
 ```
-
-### Step 8 (only if you use Firebase)
-Register your project in the [Firebase console](http://www.gameofwhales.com/documentation/firebase-settings).
-Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
-
-### Step 9 (only if you use Firebase)
-Register your firebase token in the SDK when you are getting it.
-
-```cs
-public void OnTokenReceived(object sender,
-              Firebase.Messaging.TokenReceivedEventArgs token) {
-        Debug.Log("Received Registration Token: " + token.Token);
-        //register your token at SDK
-         GameOfWhales.Instance.UpdateToken(token, GameOfWhales.PROVIDER_FCM);
-        }
-```
-
-### Step 10 (only if you use Google Cloud Messaging)
-
-Open _GameOfWhalesSettings_ form (in the Unity editor menu: go to **Window >> Game of Whales**) and enter _Android Project ID_ which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
-
-Check that the following libraries were added to your android project:
-
-```
-play-services-base-xxx.aar
-play-services-basement-xxx.aar
-play-services-gcm-xxx.aar
-play-services-identity-xxx.aar
-play-services-iid-xxx.aar
-play-services-tasks-xxx.aar
-support-v4-yyy.aar
-```
-
 
 ### Step 11
 In order to enable or disable push notifications, use the following method:
