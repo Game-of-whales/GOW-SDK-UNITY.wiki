@@ -160,6 +160,8 @@ Add a receiver to send  information about notifications to your manifest and spe
      ...
      </application>
 ```
+>It is necessary to replace ANDROID_BUNDLE_IDENTIFIER in all places of the manifest where it's specified.
+
 
 ### Step 10
 In order to send the information to **Game of Whales** regarding a player's reaction on a push notification (to increase push campaign's _Reacted_ field) of an already started app call the following method:
