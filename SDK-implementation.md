@@ -41,6 +41,8 @@ PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
   }
 ```
 
+If you don't use Unity IAP Service you need creating receipt value in [the special format](http://www.gameofwhales.com/documentation/receipts-formats).
+
 If you want to use **Game of Whales** for purchases validation, subscribe to the following events:
 
 ```cs
