@@ -237,4 +237,4 @@ It means that someone spent 1000 "coins" for 50 "gas" in "shop".
 
 It means that someone has acquired 10000 "coins" for 1 "sku" in "bank".
 
-> After the unity package import you can find code examples in the following folder: Plugins >> GameOfWhales >> Examples. In order to check operation with notifications, you can undo comments for the corresponding rows in _FirebaseExample.cs_ file.
+> You can find code examples [here](https://github.com/Game-of-whales/GOW-SDK-UNITY/tree/master/Unity5/Examples).
