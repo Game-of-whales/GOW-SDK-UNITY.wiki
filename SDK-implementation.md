@@ -224,11 +224,15 @@ You can also use the following methods:
 ```cs
     GameOfWhales.Instance.Consume("coins", 1000, "gas", 50, "shop");
 ```
+It means that someone spent 1000 "coins" for 50 "gas" in "shop".
+
 
 * ```Acquire``` - for in-app purchases. It's important to call ```acquire``` method after ```InAppPurchased```. For example: 
 
 ```cs
    GameOfWhales.Instance.Acquire("coins", 10000, sku, 1, "bank");
 ```
+
+It means that someone has acquired 10000 "coins" for 1 "sku" in "bank".
 
 > After the unity package import you can find code examples in the following folder: Plugins >> GameOfWhales >> Examples. In order to check operation with notifications, you can undo comments for the corresponding rows in _FirebaseExample.cs_ file.
