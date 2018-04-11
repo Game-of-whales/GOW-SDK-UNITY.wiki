@@ -221,6 +221,8 @@ GameOfWhales.Instance.Converting(new Dictionary<string, int> {
 ```
 
 
+
+
 You can also use the following methods:
 * ```Consume``` - to buy items for game currency. For example:
 ```cs
