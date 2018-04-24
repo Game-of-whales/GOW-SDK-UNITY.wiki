@@ -162,7 +162,16 @@ Add a receiver to send  information about notifications to your manifest and spe
      ...
      </application>
 ```
->It is necessary to replace APP_BUNDLE in all places of the manifest where it's specified.
+
+Add the next permissions to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead _APP_BUNDLE_.
+
+```cs
+<uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+<permission android:name="APP_BUNDLE.permission.C2D_MESSAGE" android:protectionLevel="signature" />
+<uses-permission android:name="APP_BUNDLE.permission.C2D_MESSAGE" />
+```
+
+>If you haven't had an android manifest in your project yet, you can use GOWAndroidManifest.xml from SDK, but you need renaming of it to AndroidManifest.xml and replace _APP_BUNDLE_ to your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) wherever it is defined. 
 
 
 ### Step 10
