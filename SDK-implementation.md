@@ -147,7 +147,7 @@ Call ```RegisterForNotifications()``` method in any place of your app where the 
 ```
 
 ### Step 9 (for Android only)
-Add a receiver to send  information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead _ANDROID_BUNDLE_IDENTIFIER_.
+Add a receiver to send  information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead _APP_BUNDLE_.
 
 ```cs
      <receiver
@@ -155,14 +155,14 @@ Add a receiver to send  information about notifications to your manifest and spe
         android:permission="com.google.android.c2dm.permission.SEND">
             <intent-filter>
                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
-               <category android:name="ANDROID_BUNDLE_IDENTIFIER"/>
+               <category android:name="APP_BUNDLE"/>
             </intent-filter>
         </receiver>
      
      ...
      </application>
 ```
->It is necessary to replace ANDROID_BUNDLE_IDENTIFIER in all places of the manifest where it's specified.
+>It is necessary to replace APP_BUNDLE in all places of the manifest where it's specified.
 
 
 ### Step 10
