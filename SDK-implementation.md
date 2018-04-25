@@ -199,7 +199,11 @@ In order to check notifications implementation send [a test notification](http:/
 
 # Profiles
 ### Step 12
-```Profile``` method should be called if key parameters of your app or a player have changed.  
+```Profile``` method should be called if key parameters of your app or a player have changed.
+
+>If you send more than 3000 properties, *Game of Whales* will sort all properties by alphabet and will save only first 3000.
+
+>If the length of property with _string_ type is more than 64 characters *Game of Whales* will save only first 64 characters.
 
 For example:
 ```cs
