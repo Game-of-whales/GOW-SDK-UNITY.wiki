@@ -43,7 +43,7 @@ PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
   }
 ```
 
-If you don't use Unity IAP Service you need creating receipt value in [the special format](http://www.gameofwhales.com/documentation/receipts-formats).
+If you don't use _Unity IAP Service_ you need creating receipt value in [the special format](http://www.gameofwhales.com/documentation/receipts-formats).
 
 If you want to use **Game of Whales** for purchases validation, subscribe to the following events:
 
@@ -201,11 +201,11 @@ In order to check notifications implementation send [a test notification](http:/
 
 # Profiles
 ### Step 12
-```Profile``` method should be called if key parameters of your app or a player have changed.
+You can send additional data about your players by using the ```Profile``` method. ```Profile``` method should be called if key parameters of your app or a player have changed.
 
->If you send more than 3000 properties, *Game of Whales* will sort all properties by alphabet and will save only first 3000.
+>If you send more than 3000 properties, *Game of Whales* will sort all properties alphabetically and will save only the first 3000.
 
->If the length of property with _string_ type is more than 64 characters *Game of Whales* will save only first 64 characters.
+>If the length of a string-type property is more than 64 characters, *Game of Whales* will save only the first 64 characters.
 
 For example:
 ```cs
