@@ -29,6 +29,8 @@ In other cases you should specify the default store manually. For example:
 
 >Check that _Android Bundle Identifier_ and _Android Public License Key_ (for Android app) and _iOS Bundle Identifier_ (for iOS app) have been filled on [_Game Settings_](http://www.gameofwhales.com/documentation/game#game-settings) page before you will make a purchase.
 
+>Pay attention! *Game of Whales* doesn't support purchases from *Unity editor* directly.
+
 To send information about purchases to **Game of Whales**, add ```InAppPurchased``` call  when you make a purchase.
 
 ```cs
