@@ -124,6 +124,8 @@ public void OnTokenReceived(object sender,
 Open _GameOfWhalesSettings_ form (in the Unity editor menu: go to **Window >> Game of Whales**) and enter _Android Project ID_ which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
 
 
+> If you don't use "Google Cloud Messaging" leave the "Android Project ID" field on the Unity settings as blank.
+
 
 Check that the following libraries were added to your android project:
 
