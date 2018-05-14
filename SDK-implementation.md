@@ -99,6 +99,13 @@ Special offer can also influence count (count of coins, for example) which a pla
   }
 ```
 
+It's possible to pass [custom data](https://www.gameofwhales.com/documentation/custom-data) to special offers. In order to get the data in game's side, use _customValues_ parameter of  _SpecialOffer_ class.
+```cs
+   string str = offer.customValues["your_string"].ToString();
+   int number = int.Parse (offer.customValues["your_int"].ToString());
+   bool boolean = bool.Parse (offer.customValues["your_bool"].ToString());
+```
+
 
 ## Notifications
 You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/documentation/push-notifications) from **Game of Whales** in your app.
