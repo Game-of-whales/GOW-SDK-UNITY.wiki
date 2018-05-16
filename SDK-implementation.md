@@ -110,7 +110,7 @@ It's possible to pass [custom data](https://www.gameofwhales.com/documentation/c
 ## Notifications
 You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/documentation/push-notifications) from **Game of Whales** in your app.
 
-### Step 4 (only if you use Firebase)
+### Step 4 (only if you use Firebase or Google Cloud Messaging)
 Register your project in the [Firebase console](http://www.gameofwhales.com/documentation/firebase-settings).
 Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
 
