@@ -112,10 +112,9 @@ You need to do this chapter steps only if you want to receive [push notification
 
 ### Step 4 (only if you use Firebase or Google Cloud Messaging)
 Register your project in the [Firebase console](http://www.gameofwhales.com/documentation/firebase-settings).
-Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup).
 
 ### Step 5 (only if you use Firebase)
-Register your firebase token in the SDK when you are getting it.
+Add [Firebase to your Unity Project](https://firebase.google.com/docs/unity/setup) and register your firebase token in the SDK when you are getting it.
 
 ```cs
 public void OnTokenReceived(object sender,
