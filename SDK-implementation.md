@@ -267,3 +267,5 @@ It means that someone spent 1000 "coins" for 50 "gas" in "shop".
 It means that someone has acquired 10000 "coins" for 1 "sku" in "bank".
 
 > You can find code examples [here](https://github.com/Game-of-whales/GOW-SDK-UNITY/tree/master/Unity5/Examples).
+
+Pay attention that the SDK sends immediately only "login" and "purchase" events. Other events ("token", "profile", etc) are collected in the bulk and sent time by time.
