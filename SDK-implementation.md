@@ -258,7 +258,7 @@ You can also use the following methods:
 It means that someone spent 1000 "coins" for 50 "gas" in "shop".
 
 
-* ```Acquire``` - for in-app purchases. It's important to call ```acquire``` method after ```InAppPurchased```. For example: 
+* ```Acquire``` - can be used for _in-app_ and _in game_ items.  It's important to call ```acquire``` method for _in-app_ items after ```InAppPurchased```. For example: 
 
 ```cs
    GameOfWhales.Instance.Acquire("coins", 10000, sku, 1, "bank");
