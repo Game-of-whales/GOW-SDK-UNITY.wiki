@@ -208,6 +208,22 @@ In order to enable or disable push notifications, use the following method:
 	GameOfWhales.Instance.SetPushNotificationsEnable(false);
 ```
 
+### Step 12 Rich notifications on iOS devices (optional)
+
+> Pay attention that this step is actual only for _Unity 2017_.
+
+If you want to send push notifications with images on iOS devices, you need to do the following steps:
+
+* Open _GameOfWhalesSettings_ form in _Unity_ project and check **Notification Service** option.
+* Create a certificate for ``{your_app_id}.notificationservice`` bundle. 
+* Specify extension's bundle id in  _Bundle postfix_ field of _GameOfWhalesSettings_ form in _Unity_ project.
+* Generate _XCODE_ project by using _Unity_. _Notification Service Extension_ will be automatically added to the project.
+
+> Make sure that _deployment target_ is 10, because in some cases _Notification Service Extension_ does not work on devices with iOS version less than _deployment target_ version.
+
+[[https://www.gameofwhales.com/sites/default/files/documentation/sdk_dep_target.png]]
+
+
 In order to check notifications implementation send [a test notification](http://www.gameofwhales.com/documentation/how-send-test-push-notification).
 
 
