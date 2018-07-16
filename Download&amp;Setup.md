@@ -37,5 +37,7 @@ Download the latest package version for Unity 5.4 or above from our server:
 
 * Fill _Bundle postfix_ field if you want to send push notifications with images (for iOS only).
 
+> _Notification Service_ option and _Bundle postfix_ field are actual only for Unity 2017 and more.
+
 
 [[NEXT &rarr;|SDK implementation]]
