@@ -29,9 +29,13 @@ Download the latest package version for Unity 5.4 or above from our server:
 
 * If you use _Google Cloud Messaging_, fill out _Android Project ID_ field: enter ID which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
 
-* Сheck the option _Debug Logging_ if you need.
+* Сheck  _Debug Logging_ option if you need.
 
-* Сheck the option _Enable notifications_ if you want to use push notifications (for iOS only).
+* Сheck  _Enable notifications_ option if you want to use push notifications (for iOS only).
+
+* Check _Notification Service_ option if you want to send push notifications with images (for iOS only).
+
+* Fill _Bundle postfix_ field if you want to send push notifications with images (for iOS only).
 
 
 [[NEXT &rarr;|SDK implementation]]
