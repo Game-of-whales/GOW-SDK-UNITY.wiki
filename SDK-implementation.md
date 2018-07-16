@@ -214,7 +214,7 @@ In order to enable or disable push notifications, use the following method:
 
 If you want to send push notifications with images on iOS devices, you need to do the following steps:
 
-* Open _GameOfWhalesSettings_ form in _Unity_ project and check **Notification Service** option.
+* Open _GameOfWhalesSettings_ form in _Unity_ project (go to **Window** >> **Game of Whales**) and check **Notification Service** option.
 * Create a certificate for ``{your_app_id}.notificationservice`` bundle. 
 * Specify extension's bundle id in  _Bundle postfix_ field of _GameOfWhalesSettings_ form in _Unity_ project.
 * Generate _XCODE_ project by using _Unity_. _Notification Service Extension_ will be automatically added to the project.
