@@ -33,9 +33,9 @@ Download the latest package version for Unity 5.4 or above from our server:
 
 * Сheck  _Enable notifications_ option if you want to use push notifications (for iOS only).
 
-* Check _Notification Service_ option if you want to send push notifications with images (for iOS only).
+* Check _Notification Service_ option if you want [to send push notifications with images](https://github.com/Game-of-whales/GOW-SDK-UNITY/wiki/SDK-implementation#step-12-rich-notifications-on-ios-devices-optional) (for iOS only).
 
-* Fill _Bundle postfix_ field if you want to send push notifications with images (for iOS only).
+* Fill _Bundle postfix_ field if you want [to send push notifications with images](https://github.com/Game-of-whales/GOW-SDK-UNITY/wiki/SDK-implementation#step-12-rich-notifications-on-ios-devices-optional) (for iOS only).
 
 > _Notification Service_ option and _Bundle postfix_ field are actual only for Unity 2017 and more.
 
