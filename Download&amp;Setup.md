@@ -18,14 +18,14 @@ Download the latest package version for Unity 5.4 or above from our server:
 
 * Check all files and press **Import**
 
- [[img/_importPackage.png]]
+ [[https://www.gameofwhales.com/sites/default/files/documentation/sdk_import_package.png]]
 
 
 * In the Unity editor menu: go to **Window >> Game of Whales**. _GameOfWhalesSettings_ form will be opened.
 
 * Enter [game key](http://www.gameofwhales.com/documentation/game) to _Game ID_ field.  
 
- [[img/_GowSettings1.png]]
+ [[https://www.gameofwhales.com/sites/default/files/documentation/sdk_settings.png]]
 
 * If you use _Google Cloud Messaging_, fill out _Android Project ID_ field: enter ID which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
 
