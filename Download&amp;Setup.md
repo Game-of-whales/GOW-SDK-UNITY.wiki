@@ -8,7 +8,7 @@ Download the latest package version for Unity 5.4 or above from our server:
 ### Registration
 * Visit our [website](http://gameofwhales.com/#/), create an account and [[register|http://gameofwhales.com/documentation/game]] your game.
 
-[[img/newGame.png]]
+[[https://www.gameofwhales.com/sites/default/files/documentation/sdk_game_settings.png]]
 
 
 
