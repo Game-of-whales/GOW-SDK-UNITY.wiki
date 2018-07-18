@@ -228,7 +228,7 @@ In order to check notifications implementation send [a test notification](http:/
 
 
 # Profiles
-### Step 12
+### Step 13
 You can send additional data about your players by using the ```Profile``` method. ```Profile``` method should be called if key parameters of your app or a player have changed.
 
 >In order to work with AI offers you should send at least 5 number-type properties and at least one progress based parameter.
@@ -249,9 +249,9 @@ GameOfWhales.Instance.Profile(new Dictionary<string, object> {
 ```
 
 # Converting
-### Step 13
+### Step 14
 
-```Converting``` method should be called when you buy or get some in-game objects, coins, currency, etc.
+If you are going to use [AI offers](https://www.gameofwhales.com/documentation/ai-offers) functionality you need to send to **Game of Whales** information about players' game activity by using _Converting_ method. _Converting_ method should be called when you buy or get some in-game objects, coins, currency, etc. [Read more...](https://www.gameofwhales.com/documentation/ai-offers#aiData)
 
 For example:
 
