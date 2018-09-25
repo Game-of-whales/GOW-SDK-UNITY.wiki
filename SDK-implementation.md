@@ -1,4 +1,11 @@
-On the previous steps, we added the SDK to a project and made a connection to _gameofwhales.com_. Now we are ready to implement the SDK. Do the following steps for this: 
+On the previous steps, we added the SDK to a project and made a connection to _gameofwhales.com_. Now we are ready to implement the SDK. Do the following steps for this.
+
+Pay attention that the SDK will ask the following permissions on the android user's device:
+```java
+    <uses-permission android:name=“android.permission.ACCESS_NETWORK_STATE” />
+    <uses-permission android:name=“android.permission.INTERNET” />
+    <uses-permission android:name=“android.permission.WAKE_LOCK” />
+``` 
 
 # Initialization
 ### Step 1
