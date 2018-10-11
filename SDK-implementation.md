@@ -63,6 +63,12 @@ If you want to use **Game of Whales** for purchases validation, subscribe to the
   }
 ```
 
+The verify state can be:
+
+* _VERIFY_STATE_LEGAL_ - a purchase is normal.
+* _VERIFY_STATE_ILLEGAL_ - a purchase is a cheater's.
+* _VERIFY_STATE_UNDEFINED_ - GOW server couldn't define the state of a purchase. 
+
 
 # Special Offers
 
