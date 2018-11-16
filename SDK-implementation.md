@@ -297,6 +297,47 @@ It means that someone spent 1000 "coins" for 50 "gas" in "shop".
 
 It means that someone has acquired 10000 "coins" for 1 "sku" in "bank".
 
+# Ads
+> It will be supported since version 2.0.20 of SDK for Unity.
+
+To handle the ads set in **Game of Whales**, you need to do some actions: 
+
+### Step 15
+
+Subscribe to the following events to get information about the current state of ad:
+
+```cs
+	GameOfWhales.Instance.OnAdClosed += OnAdClosed;
+        GameOfWhales.Instance.OnAdLoadFailed += OnAdLoadFailed;
+        GameOfWhales.Instance.OnAdLoaded += OnAdLoaded;
+```
+
+### Step 16
+
+Start to load the ads at any place of your code (for example, during the launch of the game):
+
+```cs
+	GameOfWhales.Instance.LoadAd();
+```
+
+### Step 17
+
+Add the following code to the part of your game where you want to show the ads:  
+
+```cs
+	if (GameOfWhales.Instance.IsAdLoaded())
+        {
+            GameOfWhales.Instance.ShowAd();
+        }
+	else
+	{
+            GameOfWhales.Instance.LoadAd();
+	}
+```
+
+
+
+
 > You can find code examples [here](https://github.com/Game-of-whales/GOW-SDK-UNITY/tree/master/Unity5/Examples).
 
 Pay attention that the SDK sends immediately only "login" and "purchase" events. Other events ("token", "profile", etc) are collected in the bulk and sent time by time.
