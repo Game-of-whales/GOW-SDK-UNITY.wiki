@@ -1,6 +1,6 @@
 On the previous steps, we added the SDK to a project and made a connection to _gameofwhales.com_. Now we are ready to implement the SDK. Do the following steps for this.
 
-Pay attention that the SDK will ask the following permissions on the android user's device:
+Pay attention that the SDK will ask the following permissions on the Android user's device:
 ```java
     <uses-permission android:name=“android.permission.ACCESS_NETWORK_STATE” />
     <uses-permission android:name=“android.permission.INTERNET” />
@@ -38,7 +38,7 @@ In other cases you should specify the default store manually. For example:
 
 >Pay attention! *Game of Whales* doesn't support purchases from *Unity editor* directly.
 
-To send information about purchases to **Game of Whales**, add ```InAppPurchased``` call  when you make a purchase.
+To send information about purchases to **Game of Whales**, add ```InAppPurchased``` call when you make a purchase.
 
 ```cs
 PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
@@ -77,7 +77,7 @@ You need to do this chapter steps only if you want to use [special offers](http:
 ### Step 3  
 
 Before any product can be used in a special offer it has to be bought by someone after SDK has been implemented into the game. Please make sure your game has at least one purchase of the product that is going to be used in the special offer.
-If you want to create a special offer for in game resource, please, make sure your game has at least one _converting_ event with the appropriate resource.
+If you want to create a special offer for an in-game resource, please, make sure your game has at least one _converting_ event with the appropriate resource.
 
 In order to receive the information regarding special offers' availability subscribe to the following events: 
 
@@ -85,7 +85,7 @@ In order to receive the information regarding special offers' availability subsc
         GameOfWhales.Instance.OnSpecialOfferAppeared += OnOfferAppeared;
         GameOfWhales.Instance.OnSpecialOfferedDisappeared += OnOfferDisappeared;
 ```
-You should decide what you want to do with the offer, if the appropriate event has happened. For example, once _OnOfferDisappeared_ event is received, you should remove all the graphical indications for the special offer from the game.
+You should decide what you want to do with the offer if the appropriate event has happened. For example, once _OnOfferDisappeared_ event is received, you should remove all the graphical indications for the special offer from the game.
 
 
 In order to receive special offer call the following method:
@@ -104,7 +104,7 @@ if (offer.HasPriceFactor())
   }
 ```
 
-Special offer can also influence count (count of coins, for example) which a player receive by purchase:
+Special offer can also influence count (count of coins, for example) which a player receives by purchase:
 ```cs
   if (offer.HasCountFactor())
   {
@@ -174,7 +174,7 @@ Call ```RegisterForNotifications()``` method in any place of your app where the 
 ```
 
 ### Step 9 (for Android only)
-Add a receiver to send  information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead _APP_BUNDLE_.
+Add a receiver to send the information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead _APP_BUNDLE_.
 
 ```cs
      <receiver
@@ -232,7 +232,7 @@ If you want to send push notifications with images on iOS devices, you need to d
 * Specify extension's bundle id in  _Bundle postfix_ field of _GameOfWhalesSettings_ form in _Unity_ project.
 * Generate _XCODE_ project by using _Unity_. _Notification Service Extension_ will be automatically added to the project.
 
-> Make sure that _deployment target_ is 10, because in some cases _Notification Service Extension_ does not work on devices with iOS version less than _deployment target_ version.
+> Make sure that _deployment target_ is 10 because in some cases _Notification Service Extension_ does not work on devices with the iOS version less than _deployment target_ version.
 
 [[https://www.gameofwhales.com/sites/default/files/documentation/sdk_dep_target.png]]
 
@@ -304,7 +304,7 @@ To handle the ads set in **Game of Whales**, you need to do some actions:
 
 ### Step 15
 
-Subscribe to the following events to get information about the current state of ad:
+Subscribe to the following events to get the information about the current state of the ads:
 
 ```cs
 	GameOfWhales.Instance.OnAdClosed += OnAdClosed;
