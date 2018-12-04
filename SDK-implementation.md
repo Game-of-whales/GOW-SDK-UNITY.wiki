@@ -1,3 +1,5 @@
+> The SDK is not supported if the app launches in Unity Editor.
+
 On the previous steps, we added the SDK to a project and made a connection to _gameofwhales.com_. Now we are ready to implement the SDK. Do the following steps for this.
 
 Pay attention that the SDK will ask the following permissions on the Android user's device:
