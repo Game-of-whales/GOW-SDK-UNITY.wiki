@@ -79,12 +79,14 @@ You need to do this chapter steps only if you want to use [special offers](http:
 Before any product can be used in a special offer it has to be bought by someone after SDK has been implemented into the game. Please make sure your game has at least one purchase of the product that is going to be used in the special offer.
 If you want to create a special offer for an in-game resource, please, make sure your game has at least one _converting_ event with the appropriate resource.
 
-In order to receive the information regarding special offers' availability subscribe to the following events: 
+In order to receive the information regarding special offers' availability subscribes to the following events: 
 
 ```cs
         GameOfWhales.Instance.OnSpecialOfferAppeared += OnOfferAppeared;
         GameOfWhales.Instance.OnSpecialOfferedDisappeared += OnOfferDisappeared;
 ```
+> Pay attention that the subscriptions are not supported if you launch the app from Unity editor.
+
 You should decide what you want to do with the offer if the appropriate event has happened. For example, once _OnOfferDisappeared_ event is received, you should remove all the graphical indications for the special offer from the game.
 
 
