@@ -45,7 +45,7 @@ To send information about purchases to **Game of Whales**, add ```InAppPurchased
 ```cs
 PurchaseProcessingResult IStoreListener.ProcessPurchase(PurchaseEventArgs e)
   {
-      GameOfWhales.Instance.InAppPurchased(
+      GameOfWhales.InAppPurchased(
             e.purchasedProduct.definition.id,
             (float)e.purchasedProduct.metadata.localizedPrice,
             e.purchasedProduct.metadata.isoCurrencyCode,
@@ -61,7 +61,7 @@ If you want to use **Game of Whales** for purchases validation, subscribe to the
 ```cs
   void Start()
   {
-      GameOfWhales.Instance.OnPurchaseVerified += OnPurchaseVerified;
+      GameOfWhales.OnPurchaseVerified += OnPurchaseVerified;
   }
 ```
 
@@ -84,8 +84,8 @@ If you want to create a special offer for an in-game resource, please, make sure
 In order to receive the information regarding special offers' availability subscribes to the following events: 
 
 ```cs
-        GameOfWhales.Instance.OnSpecialOfferAppeared += OnOfferAppeared;
-        GameOfWhales.Instance.OnSpecialOfferedDisappeared += OnOfferDisappeared;
+        GameOfWhales.OnSpecialOfferAppeared += OnOfferAppeared;
+        GameOfWhales.OnSpecialOfferedDisappeared += OnOfferDisappeared;
 ```
 > Pay attention that the subscriptions are not supported if you launch the app from Unity editor.
 
@@ -94,7 +94,7 @@ You should decide what you want to do with the offer if the appropriate event ha
 
 In order to receive special offer call the following method:
 ```cs
-    SpecialOffer offer = GameOfWhales.Instance.GetSpecialOffer(id);
+    SpecialOffer offer = GameOfWhales.GetSpecialOffer(id);
     if (offer != null)
     { ....
 ```
@@ -138,7 +138,7 @@ public void OnTokenReceived(object sender,
               Firebase.Messaging.TokenReceivedEventArgs token) {
         Debug.Log("Received Registration Token: " + token.Token);
         //register your token at SDK
-         GameOfWhales.Instance.UpdateToken(token, GameOfWhales.PROVIDER_FCM);
+         GameOfWhales.UpdateToken(token, GameOfWhales.PROVIDER_FCM);
         }
 ```
 
@@ -174,7 +174,7 @@ Enable the _Push Notifications_ option in the _Xcode_.
 Call ```RegisterForNotifications()``` method in any place of your app where the user should approve receiving notifications.
 
 ```cs
-    GameOfWhales.Instance.RegisterForNotifications();
+    GameOfWhales.RegisterForNotifications();
 ```
 
 ### Step 9 (for Android only)
@@ -209,12 +209,12 @@ Add the next permissions to your manifest and specify your [_Android Bundle Iden
 In order to send the information to **Game of Whales** regarding a player's reaction on a push notification (to increase push campaign's _Reacted_ field) of an already started app call the following method:
 
 ```
-GameOfWhales.Instance.OnPushDelivered += OnPushDelivered;
+GameOfWhales.OnPushDelivered += OnPushDelivered;
 ...
 private void OnPushDelivered(SpecialOffer offer, string campID, string title, string message)
     {
     	//Show the notification to a player and then call the following method
-        GameOfWhales.Instance.PushReacted(campID);
+        GameOfWhales.PushReacted(campID);
     }
 ```
 
@@ -222,7 +222,7 @@ private void OnPushDelivered(SpecialOffer offer, string campID, string title, st
 In order to enable or disable push notifications, use the following method:
 
 ```cs
-	GameOfWhales.Instance.SetPushNotificationsEnable(false);
+	GameOfWhales.SetPushNotificationsEnable(false);
 ```
 
 ### Step 12 Rich notifications on iOS devices (optional)
@@ -256,7 +256,7 @@ You can send additional data about your players by using the ```Profile``` metho
 
 For example:
 ```cs
-GameOfWhales.Instance.Profile(new Dictionary<string, object> {
+GameOfWhales.Profile(new Dictionary<string, object> {
 	            {"coins", coins},
 	            {"class", userClass},
 	            {"gender", gender},
@@ -275,7 +275,7 @@ For example:
 Someone bought one _bike_1_ for _1000 coins_ and _50 gas_. You should call the following method for this purchase: 
 
 ```cs
-GameOfWhales.Instance.Converting(new Dictionary<string, int> {
+GameOfWhales.Converting(new Dictionary<string, int> {
             {"coins", -1000},
             {"gas", -50},
             {"bike_1", 1}
@@ -288,7 +288,7 @@ GameOfWhales.Instance.Converting(new Dictionary<string, int> {
 You can also use the following methods:
 * ```Consume``` - to buy items for game currency. For example:
 ```cs
-    GameOfWhales.Instance.Consume("coins", 1000, "gas", 50, "shop");
+    GameOfWhales.Consume("coins", 1000, "gas", 50, "shop");
 ```
 It means that someone spent 1000 "coins" for 50 "gas" in "shop".
 
@@ -296,7 +296,7 @@ It means that someone spent 1000 "coins" for 50 "gas" in "shop".
 * ```Acquire``` - can be used for _in-app_ and _in game_ items.  It's important to call ```acquire``` method for _in-app_ items after ```InAppPurchased```. For example: 
 
 ```cs
-   GameOfWhales.Instance.Acquire("coins", 10000, sku, 1, "bank");
+   GameOfWhales.Acquire("coins", 10000, sku, 1, "bank");
 ```
 
 It means that someone has acquired 10000 "coins" for 1 "sku" in "bank".
@@ -311,9 +311,9 @@ To handle the ads set in **Game of Whales**, you need to do some actions:
 Subscribe to the following events to get the information about the current state of the ads:
 
 ```cs
-	GameOfWhales.Instance.OnAdClosed += OnAdClosed;
-        GameOfWhales.Instance.OnAdLoadFailed += OnAdLoadFailed;
-        GameOfWhales.Instance.OnAdLoaded += OnAdLoaded;
+	GameOfWhales.OnAdClosed += OnAdClosed;
+        GameOfWhales.OnAdLoadFailed += OnAdLoadFailed;
+        GameOfWhales.OnAdLoaded += OnAdLoaded;
 ```
 
 ### Step 16
@@ -321,7 +321,7 @@ Subscribe to the following events to get the information about the current state
 Start to load the ads at any place of your code (for example, during the launch of the game):
 
 ```cs
-	GameOfWhales.Instance.LoadAd();
+	GameOfWhales.LoadAd();
 ```
 
 ### Step 17
@@ -329,13 +329,13 @@ Start to load the ads at any place of your code (for example, during the launch 
 Add the following code to the part of your game where you want to show the ads:  
 
 ```cs
-	if (GameOfWhales.Instance.IsAdLoaded())
+	if (GameOfWhales.IsAdLoaded())
         {
-            GameOfWhales.Instance.ShowAd();
+            GameOfWhales.ShowAd();
         }
 	else
 	{
-            GameOfWhales.Instance.LoadAd();
+            GameOfWhales.LoadAd();
 	}
 ```
 
