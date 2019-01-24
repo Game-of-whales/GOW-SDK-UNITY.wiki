@@ -86,6 +86,7 @@ In order to receive the information regarding special offers' availability subsc
 ```cs
         GameOfWhales.OnSpecialOfferAppeared += OnOfferAppeared;
         GameOfWhales.OnSpecialOfferedDisappeared += OnOfferDisappeared;
+        GameOfWhales.Instance.OnFutureSpecialOfferAppeared += OnFutureSpecialOfferAppeared;
 ```
 > Pay attention that the subscriptions are not supported if you launch the app from Unity editor.
 
