@@ -81,7 +81,7 @@ You need to do this chapter steps only if you want to use [special offers](http:
 Before any product can be used in a special offer it has to be bought by someone after SDK has been implemented into the game. Please make sure your game has at least one purchase of the product that is going to be used in the special offer.
 If you want to create a special offer for an in-game resource, please, make sure your game has at least one _converting_ event with the appropriate resource.
 
-In order to receive the information regarding special offers' availability, subscribe to the following events when the application is initialized: 
+In order to receive the information regarding special offers' availability, subscribe to the following events **when the application is initialized**: 
 
 ```cs
         GameOfWhales.OnSpecialOfferAppeared += OnOfferAppeared;
