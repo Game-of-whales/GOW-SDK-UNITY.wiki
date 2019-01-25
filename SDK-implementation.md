@@ -4,9 +4,9 @@ On the previous steps, we added the SDK to a project and made a connection to _g
 
 Pay attention that the SDK will ask the following permissions on the Android user's device:
 ```java
-    <uses-permission android:name=“android.permission.ACCESS_NETWORK_STATE” />
-    <uses-permission android:name=“android.permission.INTERNET” />
-    <uses-permission android:name=“android.permission.WAKE_LOCK” />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
 ``` 
 
 # Initialization
