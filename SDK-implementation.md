@@ -340,8 +340,26 @@ Add the following code to the part of your game where you want to show the ads:
 	}
 ```
 
+# Profile's properties
 
+### Step 18
 
+You can get some profile's properties defined on **Game of Whales** side via SDK.
+
+For example, you can get the profile's property `group` by using the following code:
+
+```cs
+	var properties = GameOfWhales.GetProperties();
+	if (properties.ContainsKey("group"))
+	{
+	    var group = properties["group"] as string;
+	}
+```
+
+You can also receive the profile's group by using the special method:
+```cs
+	var group = GameOfWhales.GetUserGroup();
+```
 
 > You can find code examples [here](https://github.com/Game-of-whales/GOW-SDK-UNITY/tree/master/Unity5/Examples).
 
