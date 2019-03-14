@@ -86,8 +86,14 @@ In order to receive the information regarding special offers' availability, subs
 ```cs
         GameOfWhales.OnSpecialOfferAppeared += OnOfferAppeared;
         GameOfWhales.OnSpecialOfferedDisappeared += OnOfferDisappeared;
+```
+
+In order to get the data about [anti-churn offers](https://www.gameofwhales.com/documentation/anti-churn-offers), subscribe to the following event:
+
+```cs
         GameOfWhales.Instance.OnFutureSpecialOfferAppeared += OnFutureSpecialOfferAppeared;
 ```
+
 > Pay attention that the subscriptions are not supported if you launch the app from Unity editor.
 
 You should decide what you want to do with the offer if the appropriate event has happened. For example, once _OnOfferDisappeared_ event is received, you should remove all the graphical indications for the special offer from the game.
