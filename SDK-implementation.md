@@ -88,7 +88,7 @@ In order to receive the information regarding special offers' availability, subs
         GameOfWhales.OnSpecialOfferedDisappeared += OnOfferDisappeared;
 ```
 
-In order to get the data about [anti-churn offers](https://www.gameofwhales.com/documentation/anti-churn-offers), subscribe to the following event:
+In order to get the data about [anti-churn offers](https://www.gameofwhales.com/documentation/anti-churn-offers), subscribe to the following event **when the application is initialized**: 
 
 ```cs
         GameOfWhales.Instance.OnFutureSpecialOfferAppeared += OnFutureSpecialOfferAppeared;
