@@ -275,11 +275,11 @@ GameOfWhales.Profile(new Dictionary<string, object> {
 # Converting
 ### Step 14
 
-If you are going to use [AI offers](https://www.gameofwhales.com/documentation/ai-offers) functionality you need to send to **Game of Whales** information about players' game activity by using _Converting_ method. _Converting_ method should be called when you buy or get some in-game objects, coins, currency, etc. [Read more...](https://www.gameofwhales.com/documentation/ai-offers#aiData)
+If you are going to use [AI offers](https://www.gameofwhales.com/documentation/ai-offers) functionality you need to send to **Game of Whales** information about players' game activity by using _Converting_ method. _Converting_ method should be called to show what exactly the player spent and what he got instead of spent resources. [Read more...](https://www.gameofwhales.com/documentation/ai-offers#aiData)
 
 For example:
 
-Someone bought one _bike_1_ for _1000 coins_ and _50 gas_. You should call the following method for this purchase: 
+Someone bought one _bike_1_ for _1000 coins_ and _50 gas_. You should call the following method to reflect this operation in _Game of Whales_: 
 
 ```cs
 GameOfWhales.Converting(new Dictionary<string, int> {
@@ -292,21 +292,26 @@ GameOfWhales.Converting(new Dictionary<string, int> {
 
 
 
-You can also use the following methods:
-* ```Consume``` - to buy items for game currency. For example:
+There are 2 additional methods that can be used instead of ```Converting``` method:
+* ```Consume``` - to show that a player spends a certain amount of one resource for the purchase of a quantity of another resource.
+
+For example:
 ```cs
     GameOfWhales.Consume("coins", 1000, "gas", 50, "shop");
 ```
 It means that someone spent 1000 "coins" for 50 "gas" in "shop".
 
 
-* ```Acquire``` - can be used for _in-app_ and _in game_ items.  It's important to call ```acquire``` method for _in-app_ items after ```InAppPurchased```. For example: 
+* ```Acquire``` - to show that a player acquires a certain amount of one resource and spends a quantity of another resource. The method can be used for _in-app_ and _in game_ items.  It's important to call ```acquire``` method for _in-app_ items after ```InAppPurchased```. For example: 
 
 ```cs
    GameOfWhales.Acquire("coins", 10000, sku, 1, "bank");
 ```
 
 It means that someone has acquired 10000 "coins" for 1 "sku" in "bank".
+
+```Consume``` and ```Acquire``` methods can be called when one resource is changed to another resource. In more complicated cases (for example, when one recource is spent for several types of resources) ```Converting``` method should be called.
+
 
 # Cross promotion ads
 > It's supported since version 2.0.20 of SDK for Unity.
