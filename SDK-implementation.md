@@ -289,7 +289,7 @@ GameOfWhales.Converting(new Dictionary<string, int> {
         }, "shop");
 ```
 
-Another sample: someone bought a main pack for $5. It was in-app purchase with _mainPack_ SKU. The pack includes _100 coins_ and _1 bike_. In order to send the data that the player got _100 coins_ and _1 bike_ after the purchase of _mainPack_ to **Game of Whales**, the following ```Converting``` method should be called:
+Another sample: someone bought a main pack for $5. It was in-app purchase with _mainPack_ SKU. The pack included _100 coins_ and _1 bike_. In order to send the data that the player got _100 coins_ and _1 bike_ after the purchase of _mainPack_ to **Game of Whales**, the following ```Converting``` method should be called:
 
 ```cs
 GameOfWhales.Converting(new Dictionary<string, int> {
