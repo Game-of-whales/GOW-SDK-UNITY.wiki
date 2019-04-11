@@ -279,7 +279,7 @@ If you are going to use [AI offers](https://www.gameofwhales.com/documentation/a
 
 For example:
 
-Someone bought one _bike_1_ for _1000 coins_ and _50 gas_. You should call the following method to reflect this operation in _Game of Whales_: 
+Someone bought one _bike_1_ for _1000 coins_ and _50 gas_. You should call the following method to reflect this operation in **Game of Whales**: 
 
 ```cs
 GameOfWhales.Converting(new Dictionary<string, int> {
@@ -299,9 +299,9 @@ GameOfWhales.Converting(new Dictionary<string, int> {
         }, "shop");
 ```
 
-
-
 There are 2 additional methods that can be used instead of ```Converting``` method:
+
+
 * ```Consume``` - to show that a player spends a certain amount of one resource for the purchase of a quantity of another resource.
 
 For example:
