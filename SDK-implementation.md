@@ -21,6 +21,9 @@ If you use _Unity In-App Purchasing service_ you can do the initialization like 
     GameOfWhales.Init(GameOfWhales.GetCurrentStore());
 ```
 
+>   The subscription to `OnGameOfWhalesInitialized` is needed just if you want to get information that the SDK has been initialized.
+
+
 In other cases, you should specify the default store manually. For example:
 
 ```cs
