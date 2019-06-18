@@ -76,7 +76,7 @@ The verify state can be:
 
 * _VERIFY_STATE_LEGAL_ - a purchase is normal.
 * _VERIFY_STATE_ILLEGAL_ - a purchase is a cheater's.
-* _VERIFY_STATE_UNDEFINED_ - GOW server couldn't define the state of a purchase. 
+* _VERIFY_STATE_UNDEFINED_ - GOW server couldn't define the state of purchase. 
 
 
 
@@ -85,7 +85,7 @@ The verify state can be:
 
 > The method is available since v.2.0.24 SDK version
 
-In order to send information about purchases without verification on _Game of Whales_ side, call the following method:
+In order to send information about purchases without verification on **Game of Whales** side, call `Purchase` method. For example:
 
 ```cs
 	string productID = "product_10";
@@ -95,7 +95,7 @@ In order to send information about purchases without verification on _Game of Wh
 	GameOfWhales.Purchase(productID, currency, price * 100);
 ```
 
-> Pay attention that all purchases received through `Purchase` method (including refunds, restores, cheater's purchases) will increase the stats. So in order to have correct stats, a game developer should verify purchases on the game side and send the data only about legal purchases to _Game of Whales_ system.
+> Pay attention that all purchases received through `Purchase` method (including refunds, restores, cheater's purchases) will increase the stats. So in order to have correct stats, a game developer should verify purchases on the game side and send the data only about legal purchases to **Game of Whales** system.
 
 # Special Offers
 
