@@ -17,10 +17,11 @@ Init the _GOW SDK_ when you start your app.
 If you use _Unity In-App Purchasing service_ you can do the initialization like this:  
 
 ```cs
+    GameOfWhales.OnInitialized += OnGameOfWhalesInitialized;(Optional)
     GameOfWhales.Init(GameOfWhales.GetCurrentStore());
 ```
 
-In other cases you should specify the default store manually. For example:
+In other cases, you should specify the default store manually. For example:
 
 ```cs
    #if UNITY_IOS
@@ -35,6 +36,9 @@ In other cases you should specify the default store manually. For example:
 
 # Purchases
 ### Step 2
+
+#### Purchases with verification on GOW server side
+
 
 >Check that _Android Bundle Identifier_ and _Android Public License Key_ (for Android app) and _iOS Bundle Identifier_ (for iOS app) have been filled on [_Game Settings_](http://www.gameofwhales.com/documentation/game#game-settings) page before you will make a purchase.
 
@@ -71,6 +75,24 @@ The verify state can be:
 * _VERIFY_STATE_ILLEGAL_ - a purchase is a cheater's.
 * _VERIFY_STATE_UNDEFINED_ - GOW server couldn't define the state of a purchase. 
 
+
+
+
+#### Purchases without verification on GOW server side
+
+> The method is available since v.2.0.24 SDK version
+
+In order to send information about purchases without verification on _Game of Whales_ side, call the following method:
+
+```cs
+	string productID = "product_10";
+	string currency = "USD";
+	double price = 1.99;
+	    
+	GameOfWhales.Purchase(productID, currency, price * 100);
+```
+
+> Pay attention that all purchases received through `Purchase` method (including refunds, restores, cheater's purchases) will increase the stats. So in order to have correct stats, a game developer should verify purchases on the game side and send the data only about legal purchases to _Game of Whales_ system.
 
 # Special Offers
 
