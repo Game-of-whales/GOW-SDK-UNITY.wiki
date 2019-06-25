@@ -42,7 +42,7 @@ In other cases, you should specify the default store manually. For example:
 	bool nonPersonal = true;
 	GameOfWhales.Init(GameOfWhales.STORE_GOOGLEPLAY, nonPersonal);
 ```
-
+> The random value will be defined for the first event and it will be kept for all events until the game is removed/re-installed from the device.
 
 # Purchases
 ### Step 2
