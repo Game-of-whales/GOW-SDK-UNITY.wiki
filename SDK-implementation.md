@@ -36,6 +36,13 @@ In other cases, you should specify the default store manually. For example:
         GameOfWhales.Init(store);
 ```
 
+> **GDPR NOTE**: By default, the SDK uses advertisement ID (IDFA) as a user ID to send events to **Game of Whales** server. In order to work in a non-personal mode when a random value will be used as a user ID, the SDK should be initialized as follows:
+
+ ```cs
+	bool nonPersonal = true;
+	GameOfWhales.Init(GameOfWhales.STORE_GOOGLEPLAY, nonPersonal);
+```
+
 
 # Purchases
 ### Step 2
