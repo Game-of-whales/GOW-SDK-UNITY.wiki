@@ -163,7 +163,7 @@ It's possible to pass [custom data](https://www.gameofwhales.com/documentation/c
 ```
 
 
-## Notifications
+# Notifications
 You need to do this chapter steps only if you want to receive [push notifications](http://www.gameofwhales.com/documentation/push-notifications) from **Game of Whales** in your app.
 
 ### Step 4 (only if you use Firebase or Google Cloud Messaging)
