@@ -413,6 +413,39 @@ You can also receive the profile's group by using the special method:
 	var group = GameOfWhales.GetUserGroup();
 ```
 
+
+# A/B testing (experiments)
+
+### Step 19
+
+In order to start working with experiments, it's needed to be subscribed to the following events:
+ 
+```cs
+     GameOfWhales.SetStartExperimentDelegate(CanStartExperiment);
+     GameOfWhales.OnExperimentEnded += OnExperimentEnded;
+```
+
+
+In order to confirm that the player should take part in the experiment, it's needed to return `true` in `experiment delegate`:
+
+```cs
+   public bool CanStartExperiment(Experiment experiment)
+   {
+   	//Read experiment.payload, apply changes for experiment and return `true` if changes were applied
+	return true;
+   }
+```
+
+When the experiment is finished, `OnExperimentEnded` method will be called. You are able to remove all experiment changes or keep them for further work regardless of the experiment:
+
+```cs
+  private void OnExperimentEnded(Experiment experiment)
+  {
+       //Remove experiment changes or keep them
+  }
+```
+
+
 > You can find code examples [here](https://github.com/Game-of-whales/GOW-SDK-UNITY/tree/master/Unity5/Examples).
 
 Pay attention that the SDK sends immediately only "login" and "purchase" events. Other events ("token", "profile", etc) are collected in the bulk and sent time by time.
