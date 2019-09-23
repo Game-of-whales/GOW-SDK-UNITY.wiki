@@ -414,7 +414,7 @@ You can also receive the profile's group by using the special method:
 
 # A/B testing (experiments)
 
-> It's supported since version 2.0.28 of SDK for Unity.
+> It's supported since version 2.0.29 of SDK for Unity.
 
 ### Step 19
 
