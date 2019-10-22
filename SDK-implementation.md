@@ -18,10 +18,14 @@ If you use _Unity In-App Purchasing service_ you can do the initialization like 
 
 ```cs
     GameOfWhales.OnInitialized += OnGameOfWhalesInitialized;(Optional)
+    GameOfWhales.OnConnected += OnGameOfWhalesConnected;(Optional)
+    
     GameOfWhales.Init(GameOfWhales.GetCurrentStore());
 ```
 
->   The subscription to `OnGameOfWhalesInitialized` is needed just if you want to get information that the SDK has been initialized.
+> The subscription to `OnGameOfWhalesInitialized` is needed just if you want to get information that the SDK has been initialized.
+
+> `OnConnected` is called after the GOW server response with `dataReceived`: `true`. If there was no response from the GOW server, there was an error during the request to the server or the game is offline, `dataReceived` is `false`. `OnConnected` callback is supported since 2.0.32 version of SDK.
 
 
 In other cases, you should specify the default store manually. For example:
@@ -155,7 +159,7 @@ Special offer can also influence count (count of coins, for example) which a pla
   }
 ```
 
-It's possible to pass [custom data](https://www.gameofwhales.com/documentation/custom-data) to special offers. In order to get the data in game's side, use _customValues_ parameter of  _SpecialOffer_ class.
+It's possible to pass [custom data](https://www.gameofwhales.com/documentation/custom-data) to special offers. In order to get the data in the game's side, use _customValues_ parameter of  _SpecialOffer_ class.
 ```cs
    string str = offer.customValues["your_string"].ToString();
    int number = int.Parse (offer.customValues["your_int"].ToString());
@@ -217,7 +221,7 @@ Call ```RegisterForNotifications()``` method in any place of your app where the 
 ```
 
 ### Step 9 (for Android only)
-Add a receiver to send the information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead _APP_BUNDLE_.
+Add a receiver to send the information about notifications to your manifest and specify your [_Android Bundle Identifier_](http://www.gameofwhales.com/documentation/android-settings) instead of _APP_BUNDLE_.
 
 ```cs
      <receiver
@@ -319,7 +323,7 @@ GameOfWhales.Converting(new Dictionary<string, int> {
         }, "shop");
 ```
 
-Another sample: someone bought a main pack for $5. It was in-app purchase with _mainPack_ SKU. The pack included _100 coins_ and _1 bike_. In order to send the data that the player got _100 coins_ and _1 bike_ after the purchase of _mainPack_ to **Game of Whales**, the following ```Converting``` method should be called:
+Another sample: someone bought the main pack for $5. It was an in-app purchase with _mainPack_ SKU. The pack included _100 coins_ and _1 bike_. In order to send the data that the player got _100 coins_ and _1 bike_ after the purchase of _mainPack_ to **Game of Whales**, the following ```Converting``` method should be called:
 
 ```cs
 GameOfWhales.Converting(new Dictionary<string, int> {
@@ -435,6 +439,9 @@ In order to confirm that the player should take part in the experiment, it's nee
 	return true;
    }
 ```
+
+In order to check if there is an experiment at the start of the application, subscribe to `OnConnected` callback (see _Step 1_). If the experiment exists, `CanStartExperiment` delegate will be called before `OnConnected`.
+
 
 When the experiment is finished, `OnExperimentEnded` method will be called. You are able to remove all experiment changes or keep them for further work regardless of the experiment:
 
