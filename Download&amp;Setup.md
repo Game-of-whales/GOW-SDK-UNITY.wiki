@@ -39,5 +39,7 @@ Download the latest package version for Unity 5.4 or above from our server:
 
 > _Notification Service_ option and _Bundle postfix_ field are actual only for Unity 2017 and more.
 
+> **NOTE about Android X**: if your project uses the libraries for _Android X_, [**download com.gameofwhales.sdkx-&lt;version&gt;.aar**](https://github.com/Game-of-whales/GOW-SDK-UNITY/releases/download/v2.0.32/com.gameofwhales.sdkx-2.0.32.aar) library, remove **com.gameofwhales.sdk-&lt;version&gt;.aar** from your project and add **com.gameofwhales.sdkx-&lt;version&gt;.aar**. _&lt;version&gt;_ is the number of used SDK version. It's supported since 2.0.32 version of SDK.
+
 
 [[NEXT &rarr;|SDK implementation]]
