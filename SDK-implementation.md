@@ -9,7 +9,7 @@ Pay attention that the SDK will ask the following permissions on the Android use
     <uses-permission android:name="android.permission.WAKE_LOCK" />
 ``` 
 
-> **NOTE about Android X**: if your project uses the libraries for _Android X_, [**download com.gameofwhales.sdkx-&lt;version&gt;.aar**](https://github.com/Game-of-whales/GOW-SDK-UNITY/releases/download/v2.0.32/com.gameofwhales.sdkx-2.0.32.aar) library, remove **com.gameofwhales.sdk-&lt;version&gt;.aar** from your project and add **com.gameofwhales.sdkx-&lt;version&gt;.aar**. _&lt;version&gt;_ is the number of used SDK version. 
+> **NOTE about Android X**: if your project uses the libraries for _Android X_, [**download com.gameofwhales.sdkx-&lt;version&gt;.aar**](https://github.com/Game-of-whales/GOW-SDK-UNITY/releases/download/v2.0.32/com.gameofwhales.sdkx-2.0.32.aar) library, remove **com.gameofwhales.sdk-&lt;version&gt;.aar** from your project and add **com.gameofwhales.sdkx-&lt;version&gt;.aar**. _&lt;version&gt;_ is the number of used SDK version. It's supported since 2.0.32 version of SDK.
 
 
 # Initialization
