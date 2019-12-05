@@ -37,6 +37,7 @@ In other cases, you should specify the default store manually. For example:
    #if UNITY_IOS
         string store = GameOfWhales.STORE_APPLEAPPSTORE;
    #else
+        // any value from the list: STORE_GOOGLEPLAY, STORE_SAMSUNG     
         string store = GameOfWhales.STORE_GOOGLEPLAY;
    #endif
         
