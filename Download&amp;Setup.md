@@ -2,7 +2,7 @@
 
 Download the latest package version for Unity 5.4 or above from our server: 
 
-[[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-UNITY/releases/download/v2.0.33/gameofwhales-2.0.33.unitypackage)
+[[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-UNITY/releases/download/2.0.36/gameofwhales-package-2.0.36.unitypackage)
 
 
 ### Registration
@@ -29,7 +29,7 @@ Download the latest package version for Unity 5.4 or above from our server:
 
 * If you use _Google Cloud Messaging_, fill out _Android Project ID_ field: enter ID which will be used to get a token. You can also specify _Firebase Sender ID_ instead of _Android Project ID_.
 
-* Сheck  _Debug Logging_ option if you need.
+* Сheck  _Debug Logging_ option if you need it.
 
 * Сheck  _Enable notifications_ option if you want to use push notifications (for iOS only).
 
@@ -39,7 +39,7 @@ Download the latest package version for Unity 5.4 or above from our server:
 
 > _Notification Service_ option and _Bundle postfix_ field are actual only for Unity 2017 and more.
 
-> **NOTE about Android X**: if your project uses the libraries for _Android X_, [**download com.gameofwhales.sdkx-&lt;version&gt;.aar**](https://github.com/Game-of-whales/GOW-SDK-UNITY/releases/download/v2.0.33/com.gameofwhales.sdkx-2.0.33.aar) library, remove **com.gameofwhales.sdk-&lt;version&gt;.aar** from your project and add **com.gameofwhales.sdkx-&lt;version&gt;.aar**. _&lt;version&gt;_ is the number of used SDK version. It's supported since 2.0.32 version of SDK.
+> **NOTE about Android X**: if your project uses the libraries for _Android X_, [**download com.gameofwhales.sdkx-&lt;version&gt;.aar**](https://github.com/Game-of-whales/GOW-SDK-UNITY/releases/download/2.0.36/com.gameofwhales.sdkx-2.0.36.aar) library, remove **com.gameofwhales.sdk-&lt;version&gt;.aar** from your project and add **com.gameofwhales.sdkx-&lt;version&gt;.aar**. _&lt;version&gt;_ is the number of used SDK version. It's supported since 2.0.32 version of SDK.
 
 
 [[NEXT &rarr;|SDK implementation]]
