@@ -2,7 +2,7 @@
 
 Download the latest package version for Unity 5.4 or above from our server: 
 
-[[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-UNITY/releases/download/2.0.38/gameofwhales-2.0.38.unitypackage)
+[[[img/download.png]]](https://github.com/Game-of-whales/GOW-SDK-UNITY/releases/download/2.0.39/gameofwhales-2.0.39.unitypackage)
 
 
 ### Registration
